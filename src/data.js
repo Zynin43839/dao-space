@@ -80,7 +80,7 @@ export const projects = [
       "A privacy-first diary app that finds memories by meaning, chats with your own entries, and turns a period into a mood summary plus an illustration. Next.js frontend, Elysia API, Supabase with pgvector, Google Gemini.",
     tech: [
       "Next.js",
-      "Elysia (Bun)",
+      "Elysia on Node",
       "TypeScript",
       "Supabase Postgres",
       "pgvector",
@@ -90,11 +90,12 @@ export const projects = [
       "Semantic search and RAG chat on pgvector (HNSW) with per-user Row Level Security enforced in the database",
       "15 API endpoints behind httpOnly cookie sessions, with a per-route rate limit that answers 429",
       "PDPA consent gate before any external AI call, revocable from settings, plus export and delete-all",
-      "Thai and English UI from a single dictionary, 22 automated tests and a GitHub Actions pipeline",
+      "Thai and English UI from one dictionary, 250 quality checks and 108 browser tests before every deploy",
     ],
     links: {
       repo: "https://github.com/Zynin43839/rag-diary",
       caseStudy: "https://oranut-blueprint.vercel.app/#work",
+      app: "https://rag-diary-app.vercel.app",
     },
   },
 

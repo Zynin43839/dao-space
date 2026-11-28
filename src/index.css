@@ -300,3 +300,19 @@ body {
 .terminal-output::-webkit-scrollbar-track {
   background: transparent;
 }
+
+/* Project chooser: the two destinations behind one "Case Study" button */
+.project-chooser {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  width: min(720px, 92vw);
+  color: inherit;
+}
+.project-chooser::backdrop {
+  background: rgba(4, 7, 18, 0.72);
+  backdrop-filter: blur(4px);
+}
+.project-chooser:not([open]) {
+  display: none;
+}

@@ -5,6 +5,7 @@ import Header from "../components/Header";
 import Section from "../components/Section";
 import Starfield from "../components/Starfield";
 import { FancyLink } from "../components/FancyLink";
+import ProjectChooser from "../components/ProjectChooser";
 
 import {
   profile,
@@ -199,79 +200,89 @@ const Skills = () => (
   </Section>
 );
 
-const Projects = () => (
-  <Section id="projects" title="Projects">
-    <div className="grid md:grid-cols-2 gap-6">
-      {projects.map((p, i) => (
-        <motion.article
-          key={i}
-          className="card"
-          whileHover={{
-            y: -6,
-            scale: 1.01,
-            boxShadow:
-              "0 0 0 1px rgba(255,255,255,.08), 0 0 42px rgba(124,77,255,.35)",
-          }}
-          whileTap={{ scale: 0.995 }}
-          transition={{ type: "spring", stiffness: 260, damping: 18 }}
-        >
-          <div className="flex items-center justify-between gap-4 mb-2">
-            <h3 className="text-lg md:text-xl font-semibold">{p.name}</h3>
-            <span className="text-xs text-white/60">{p.period}</span>
-          </div>
-          <p className="text-white/80">{p.description}</p>
-          <div className="mt-3 flex flex-wrap gap-2">
-            {p.tech.map((t, k) => (
-              <span
-                key={k}
-                className="px-2 py-1 rounded-md bg-white/10 text-xs"
-              >
-                {t}
-              </span>
-            ))}
-          </div>
-          <ul className="list-disc list-inside mt-3 text-white/85 space-y-1">
-            {p.highlights.map((h, k) => (
-              <li key={k}>{h}</li>
-            ))}
-          </ul>
-          <div className="mt-4 flex flex-wrap gap-3">
-            {p.links.demo && (
-              <FancyLink
-                className="btn"
-                href={p.links.demo}
-                target="_blank"
-                rel="noreferrer"
-              >
-                Demo
-              </FancyLink>
-            )}
-            {p.links.caseStudy && (
-              <FancyLink
-                className="btn-outline"
-                href={p.links.caseStudy}
-                target="_blank"
-                rel="noreferrer"
-              >
-                Case Study
-              </FancyLink>
-            )}
-            {p.links.repo && (
-              <FancyLink
-                className="btn-outline"
-                href={p.links.repo}
-                target="_blank"
-                rel="noreferrer"
-              >
-                Repo
-              </FancyLink>
-            )}
-          </div>
-        </motion.article>
-      ))}
-    </div>
-  </Section>
-);
+const Projects = () => {
+  const [chooser, setChooser] = useState(null);
+
+  return (
+    <Section id="projects" title="Projects">
+      <div className="grid md:grid-cols-2 gap-6">
+        {projects.map((p, i) => (
+          <motion.article
+            key={i}
+            className="card"
+            whileHover={{
+              y: -6,
+              scale: 1.01,
+              boxShadow:
+                "0 0 0 1px rgba(255,255,255,.08), 0 0 42px rgba(124,77,255,.35)",
+            }}
+            whileTap={{ scale: 0.995 }}
+            transition={{ type: "spring", stiffness: 260, damping: 18 }}
+          >
+            <div className="flex items-center justify-between gap-4 mb-2">
+              <h3 className="text-lg md:text-xl font-semibold">{p.name}</h3>
+              <span className="text-xs text-white/60">{p.period}</span>
+            </div>
+            <p className="text-white/80">{p.description}</p>
+            <div className="mt-3 flex flex-wrap gap-2">
+              {p.tech.map((t, k) => (
+                <span
+                  key={k}
+                  className="px-2 py-1 rounded-md bg-white/10 text-xs"
+                >
+                  {t}
+                </span>
+              ))}
+            </div>
+            <ul className="list-disc list-inside mt-3 text-white/85 space-y-1">
+              {p.highlights.map((h, k) => (
+                <li key={k}>{h}</li>
+              ))}
+            </ul>
+            <div className="mt-4 flex flex-wrap gap-3">
+              {p.links.caseStudy && (
+                <button
+                  type="button"
+                  className="btn-outline"
+                  onClick={() => setChooser(p)}
+                >
+                  Case Study
+                </button>
+              )}
+              {p.links.demo && (
+                <FancyLink
+                  className="btn"
+                  href={p.links.demo}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Demo
+                </FancyLink>
+              )}
+              {p.links.repo && (
+                <FancyLink
+                  className="btn-outline"
+                  href={p.links.repo}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Repo
+                </FancyLink>
+              )}
+            </div>
+          </motion.article>
+        ))}
+      </div>
+
+      <ProjectChooser
+        open={Boolean(chooser)}
+        onClose={() => setChooser(null)}
+        projectPage={chooser?.links.caseStudy ?? ""}
+        appUrl={chooser?.links.app ?? "https://rag-diary-app.vercel.app"}
+      />
+    </Section>
+  );
+};
 
 const Experience = () => (
   <Section id="experience" title="Experience">
