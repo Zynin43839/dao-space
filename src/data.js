@@ -94,7 +94,7 @@ export const projects = [
     ],
     links: {
       repo: "https://github.com/Zynin43839/rag-diary",
-      caseStudy: "https://oranut-blueprint.vercel.app/#work",
+      caseStudy: "https://oranut-blueprint.vercel.app/#rag-diary",
       app: "https://rag-diary-app.vercel.app",
     },
   },
