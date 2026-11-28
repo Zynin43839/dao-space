@@ -9,7 +9,16 @@ import { ArrowUpRight, BookOpen, PlayCircle, X } from "lucide-react";
  * opens the app alone learns nothing about why it exists, how it is built or what it
  * cannot do, and the demo credentials live on that page.
  */
-export default function ProjectChooser({ open, onClose, projectPage, appUrl }) {
+export default function ProjectChooser({
+  open,
+  onClose,
+  name,
+  projectPage,
+  appUrl,
+  readBlurb,
+  appBlurb,
+  appLabel,
+}) {
   const ref = useRef(null);
 
   useEffect(() => {
@@ -39,7 +48,7 @@ export default function ProjectChooser({ open, onClose, projectPage, appUrl }) {
       <div className="card !p-0 overflow-hidden">
         <div className="flex items-start justify-between gap-4 p-6 pb-0">
           <div>
-            <p className="text-xs tracking-[0.2em] uppercase text-white/50">RAG-Diary</p>
+            <p className="text-xs tracking-[0.2em] uppercase text-white/50">{name}</p>
             <h2 id="chooser-title" className="mt-1 text-xl md:text-2xl font-bold">
               Where would you like to go?
             </h2>
@@ -74,8 +83,8 @@ export default function ProjectChooser({ open, onClose, projectPage, appUrl }) {
               Read the project
             </span>
             <span className="mt-2 block text-sm text-white/70">
-              Origin, a four-step walkthrough, a three-minute film, the measured security table
-              and the limits. The demo credentials sit on that page.
+              {readBlurb ||
+                "Origin, a four-step walkthrough, a three-minute film, the measured security table and the limits. The demo credentials sit on that page."}
             </span>
             <span className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-accent">
               Open the project page <ArrowUpRight size={16} />
@@ -96,10 +105,11 @@ export default function ProjectChooser({ open, onClose, projectPage, appUrl }) {
               Open the app
             </span>
             <span className="mt-2 block text-sm text-white/70">
-              Sign in or create an account. The shared demo account is listed on the project page.
+              {appBlurb ||
+                "Sign in or create an account. The shared demo account is listed on the project page."}
             </span>
             <span className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-white/80">
-              Open rag-diary-app <ArrowUpRight size={16} />
+              Open {appLabel || "rag-diary-app"} <ArrowUpRight size={16} />
             </span>
           </a>
         </div>
