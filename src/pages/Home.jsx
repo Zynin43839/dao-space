@@ -4,7 +4,7 @@ import { Github, Linkedin, Mail, MapPin, Star } from "lucide-react";
 import Header from "../components/Header";
 import Section from "../components/Section";
 import Starfield from "../components/Starfield";
-import { FancyLink, FancyRouterLink } from "../components/FancyLink";
+import { FancyLink } from "../components/FancyLink";
 
 import {
   profile,
@@ -247,9 +247,14 @@ const Projects = () => (
               </FancyLink>
             )}
             {p.links.caseStudy && (
-              <FancyRouterLink className="btn-outline" to={p.links.caseStudy}>
+              <FancyLink
+                className="btn-outline"
+                href={p.links.caseStudy}
+                target="_blank"
+                rel="noreferrer"
+              >
                 Case Study
-              </FancyRouterLink>
+              </FancyLink>
             )}
             {p.links.repo && (
               <FancyLink
