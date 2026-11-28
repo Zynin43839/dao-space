@@ -64,8 +64,9 @@ export default function ProjectChooser({
         </div>
 
         <p className="px-6 pt-2 text-sm text-white/70">
-          Two ways in. Reading the project first is the better route: it explains what the app
-          does, how it is built and where its limits are.
+          {appUrl
+            ? "Two ways in. Reading the project first is the better route: it explains what the app does, how it is built and where its limits are."
+            : "The project page is the way in: it explains what the app does, how it is built and where its limits are."}
         </p>
 
         <div className="grid gap-3 p-6 sm:grid-cols-2">
@@ -91,27 +92,29 @@ export default function ProjectChooser({
             </span>
           </a>
 
-          <a
-            href={appUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="group rounded-xl border border-white/15 bg-white/5 p-4 transition hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
-          >
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-white/70">
-              Or go straight in
-            </span>
-            <span className="mt-3 flex items-center gap-2 font-semibold">
-              <PlayCircle size={18} className="text-accent" aria-hidden="true" />
-              Open the app
-            </span>
-            <span className="mt-2 block text-sm text-white/70">
-              {appBlurb ||
-                "Sign in or create an account. The shared demo account is listed on the project page."}
-            </span>
-            <span className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-white/80">
-              Open {appLabel || "rag-diary-app"} <ArrowUpRight size={16} />
-            </span>
-          </a>
+          {appUrl && (
+            <a
+              href={appUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="group rounded-xl border border-white/15 bg-white/5 p-4 transition hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
+            >
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-white/70">
+                Or go straight in
+              </span>
+              <span className="mt-3 flex items-center gap-2 font-semibold">
+                <PlayCircle size={18} className="text-accent" aria-hidden="true" />
+                Open the app
+              </span>
+              <span className="mt-2 block text-sm text-white/70">
+                {appBlurb ||
+                  "Sign in or create an account. The shared demo account is listed on the project page."}
+              </span>
+              <span className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-white/80">
+                Open {appLabel || "rag-diary-app"} <ArrowUpRight size={16} />
+              </span>
+            </a>
+          )}
         </div>
       </div>
     </dialog>
