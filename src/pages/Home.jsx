@@ -277,8 +277,12 @@ const Projects = () => {
       <ProjectChooser
         open={Boolean(chooser)}
         onClose={() => setChooser(null)}
+        name={chooser?.chooser?.name ?? chooser?.name?.split(" — ")[0] ?? ""}
         projectPage={chooser?.links.caseStudy ?? ""}
         appUrl={chooser?.links.app ?? "https://rag-diary-app.vercel.app"}
+        readBlurb={chooser?.chooser?.read}
+        appBlurb={chooser?.chooser?.app}
+        appLabel={chooser?.chooser?.appLabel}
       />
     </Section>
   );

@@ -98,6 +98,36 @@ export const projects = [
       app: "https://rag-diary-app.vercel.app",
     },
   },
+  {
+    name: "The Shared Album — guest photo album for one event (Full-stack, solo)",
+    period: "Nov 2026",
+    description:
+      "A photo album for an event: guests upload from their own phone under their name, and the hosts download the whole album later. Cloudflare Workers, R2 and a service-worker offline shell, delivered with a 25-document BA/SA set.",
+    tech: [
+      "Cloudflare Workers",
+      "R2",
+      "Durable Objects",
+      "Vanilla JS",
+      "Service Worker",
+      "GitHub Actions",
+    ],
+    highlights: [
+      "40 quality checks, 30 unit and 22 browser tests behind one gate that blocks a deploy",
+      "The browser prepares every file: EXIF-safe resize, HEIC conversion, and an IndexedDB queue that survives a closed tab",
+      "Offline shell with every module precached, plus a 7-point uptime probe every 30 minutes",
+    ],
+    links: {
+      repo: "https://github.com/Zynin43839/shared-album",
+      caseStudy: "https://oranut-keepsake.vercel.app/",
+      app: "https://shared-album.rj-wedding.workers.dev/?e=demo-2027",
+    },
+    chooser: {
+      name: "The Shared Album",
+      read: "Origin, the four-step walkthrough, five screenshots from the running app, the measured security table and seven limits. There is no film yet, and the page says why.",
+      app: "Open the demo album with its code. There is no account to create.",
+      appLabel: "the demo album",
+    },
+  },
 
 ];
 
