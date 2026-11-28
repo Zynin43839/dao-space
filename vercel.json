@@ -2,12 +2,6 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
-      "source": "/(.*)",
-      "has": [{ "type": "host", "value": "dao-portfolio-space.vercel.app" }],
-      "destination": "https://dao-space.vercel.app/$1",
-      "permanent": true
-    },
-    {
       "source": "/case-study/rag-diary",
       "destination": "https://oranut-blueprint.vercel.app/#work",
       "permanent": true
