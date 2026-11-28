@@ -119,10 +119,13 @@ export const projects = [
     links: {
       repo: "https://github.com/Zynin43839/shared-album",
       caseStudy: "https://oranut-keepsake.vercel.app/",
+      app: "https://shared-album-demo.rj-wedding.workers.dev/?e=demo-2027",
     },
     chooser: {
       name: "The Shared Album",
-      read: "Origin, the four-step walkthrough, five screenshots from the running app, the measured security table and seven limits. There is no public demo: the real album belongs to the people in it.",
+      read: "Origin, the four-step walkthrough, five screenshots from the running app, the measured security table and seven limits.",
+      app: "Open the public demo album. It is a separate deployment with its own bucket and the code is on the project page.",
+      appLabel: "the demo album",
     },
   },
 
