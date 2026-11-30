@@ -3,7 +3,7 @@
   "redirects": [
     {
       "source": "/case-study/rag-diary",
-      "destination": "https://oranut-blueprint.vercel.app/work/rag-diary",
+      "destination": "https://oranut-blueprint.vercel.app/#rag-diary",
       "permanent": true
     }
   ],
