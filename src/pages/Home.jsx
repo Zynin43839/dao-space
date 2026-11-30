@@ -28,9 +28,8 @@ const Hero = () => (
           className="grid gap-10 md:grid-cols-[1.25fr_0.75fr] items-center"
         >
           <div className="grid gap-6">
-            <span className="inline-flex items-center gap-2 text-m uppercase tracking-wider text-white/70">
-              <Star size={20} className="opacity-60" /> Junior
-              Full-Stack/Backend Developer
+            <span className="inline-flex items-center gap-2 text-xs md:text-sm uppercase tracking-wider text-white/70">
+              <Star size={18} className="opacity-60 shrink-0" /> {profile.title}
             </span>
             <h1 className="text-3xl md:text-5xl font-extrabold leading-tight">
               Oranut Suphatamat (Dao)
@@ -39,9 +38,9 @@ const Hero = () => (
               {profile.greetingContainer}
             </p>
 
-            <div className="flex flex-wrap gap-3 pt-2">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 pt-2">
               <FancyLink
-                className="btn-outline"
+                className="btn-outline w-full sm:w-auto"
                 href={profile.contacts.github}
                 target="_blank"
                 rel="noreferrer"
@@ -49,7 +48,7 @@ const Hero = () => (
                 <Github size={16} /> GitHub
               </FancyLink>
               <FancyLink
-                className="btn-outline"
+                className="btn-outline w-full sm:w-auto"
                 href={profile.contacts.linkedin}
                 target="_blank"
                 rel="noreferrer"
@@ -57,7 +56,7 @@ const Hero = () => (
                 <Linkedin size={16} /> LinkedIn
               </FancyLink>
               <FancyLink
-                className="btn"
+                className="btn w-full sm:w-auto"
                 href="mailto:oranut43939@gmail.com?subject=Request%20for%20CV"
               >
                 <Mail size={16} /> Request my CV
@@ -219,7 +218,7 @@ const Projects = () => {
             whileTap={{ scale: 0.995 }}
             transition={{ type: "spring", stiffness: 260, damping: 18 }}
           >
-            <div className="flex items-center justify-between gap-4 mb-2">
+            <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4 mb-2">
               <h3 className="text-lg md:text-xl font-semibold">{p.name}</h3>
               <span className="text-xs text-white/60">{p.period}</span>
             </div>
@@ -234,7 +233,7 @@ const Projects = () => {
                 </span>
               ))}
             </div>
-            <ul className="list-disc list-inside mt-3 text-white/85 space-y-1">
+            <ul className="list-disc pl-5 mt-3 text-white/85 space-y-1">
               {p.highlights.map((h, k) => (
                 <li key={k}>{h}</li>
               ))}
@@ -299,7 +298,7 @@ const Experience = () => (
             </h3>
             <span className="text-xs text-white/60">{e.period}</span>
           </div>
-          <ul className="list-disc list-inside mt-2 space-y-1 text-white/85">
+          <ul className="list-disc pl-5 mt-2 space-y-1 text-white/85">
             {e.bullets.map((b, j) => (
               <li key={j}>{b}</li>
             ))}
@@ -316,7 +315,7 @@ const Education = () => (
       <div key={i} className="card">
         <h3 className="font-semibold">{ed.degree}</h3>
         <div className="text-white/80">{ed.school}</div>
-        <ul className="list-disc list-inside mt-2 text-white/85">
+        <ul className="list-disc pl-5 mt-2 text-white/85">
           {ed.extras?.map((x, j) => (
             <li key={j}>{x}</li>
           ))}
@@ -333,7 +332,7 @@ const Certification = () => (
         <h3 className="font-semibold">{cer.degree}</h3>
         <div className="text-white/80">{cer.school}</div>
         {cer.extras?.length ? (
-          <ul className="list-disc list-inside mt-2 text-white/85">
+          <ul className="list-disc pl-5 mt-2 text-white/85">
             {cer.extras.map((x, j) => (
               <li key={j}>{x}</li>
             ))}
@@ -348,8 +347,9 @@ const Contact = () => (
   <Section id="contact" title="Contact">
     <div className="card">
       <p className="text-white/80 mb-4">
-        Please contact me via email or LinkedIn for any inquiries,
-        collaborations, or opportunities. I look forward to connecting with you!
+        Open to business analyst and system analyst roles, and to the occasional
+        freelance documentation job. Email or LinkedIn reaches me fastest; the CV
+        request button can be used for either.
       </p>
       <div className="flex flex-wrap gap-3">
         <FancyLink className="btn" href={`mailto:${profile.contacts.email}`}>
