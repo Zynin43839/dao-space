@@ -90,7 +90,7 @@ export const projects = [
       "Semantic search and RAG chat on pgvector (HNSW) with per-user Row Level Security enforced in the database",
       "15 API endpoints behind httpOnly cookie sessions, with a per-route rate limit that answers 429",
       "PDPA consent gate before any external AI call, revocable from settings, plus export and delete-all",
-      "Thai and English UI from one dictionary, 250 quality checks and 108 browser tests before every deploy",
+      "Thai and English UI from one dictionary, 253 quality checks and 108 browser tests before every deploy",
     ],
     links: {
       repo: "https://github.com/Zynin43839/rag-diary",
