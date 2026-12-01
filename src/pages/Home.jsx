@@ -276,7 +276,7 @@ const Projects = () => {
       <ProjectChooser
         open={Boolean(chooser)}
         onClose={() => setChooser(null)}
-        name={chooser?.chooser?.name ?? chooser?.name?.split(" — ")[0] ?? ""}
+        name={chooser?.chooser?.name ?? chooser?.name?.split(": ")[0] ?? ""}
         projectPage={chooser?.links.caseStudy ?? ""}
         appUrl={chooser?.links.app}
         readBlurb={chooser?.chooser?.read}

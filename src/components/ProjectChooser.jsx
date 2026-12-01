@@ -5,7 +5,7 @@ import { ArrowUpRight, BookOpen, PlayCircle, X } from "lucide-react";
  * The choice behind "Case Study".
  *
  * A card cannot hold two destinations, and the two are genuinely different: one is the
- * reading, the other is the product. The reading comes first on purpose — a visitor who
+ * reading, the other is the product. The reading comes first on purpose: a visitor who
  * opens the app alone learns nothing about why it exists, how it is built or what it
  * cannot do, and the demo credentials live on that page.
  */

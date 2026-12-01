@@ -35,7 +35,7 @@ function Starfield() {
   );
 }
 
-const promptLabel = "Oranut_s Portfolio";
+const promptLabel = "Oranut's Portfolio";
 
 const slugify = (s) =>
   String(s)
@@ -69,7 +69,7 @@ function tokenize(line) {
 
 /** ตาราง compact สำหรับรายชื่อโปรเจกต์ (ให้พอดีกับเทอร์มินัล) */
 function renderTable(headers, rows) {
-  // [ID, Name, Period, Demo, Repo] — caps แบบกระชับ
+  // [ID, Name, Period, Demo, Repo] : caps แบบกระชับ
   const caps = [3, 28, 14, 20, 20]; // รวม ~85 คอลัมน์ (ก่อนช่องว่าง/เส้นแบ่ง)
   const widths = headers.map((h, i) =>
     Math.min(
@@ -95,9 +95,9 @@ function renderTable(headers, rows) {
 
 /** ตารางรายละเอียดโปรเจกต์ (compact) */
 function projectTable(p, idx) {
-  const safe = (v) => (v == null ? "—" : String(v));
-  const demo = p?.links?.demo && p.links.demo !== "#" ? p.links.demo : "—";
-  const repo = p?.links?.repo && p.links.repo !== "#" ? p.links.repo : "—";
+  const safe = (v) => (v == null ? "-" : String(v));
+  const demo = p?.links?.demo && p.links.demo !== "#" ? p.links.demo : "-";
+  const repo = p?.links?.repo && p.links.repo !== "#" ? p.links.repo : "-";
 
   const headers = ["Field", "Value"];
   const rows = [
@@ -425,9 +425,9 @@ export default function Terminal() {
         const rows = projects.map((p, i) => [
           i + 1,
           p.name,
-          p.period || "—",
-          p.links?.demo && p.links.demo !== "#" ? p.links.demo : "—",
-          p.links?.repo && p.links.repo !== "#" ? p.links.repo : "—",
+          p.period || "-",
+          p.links?.demo && p.links.demo !== "#" ? p.links.demo : "-",
+          p.links?.repo && p.links.repo !== "#" ? p.links.repo : "-",
         ]);
         newOutput += renderTable(headers, rows);
         break;
@@ -472,7 +472,7 @@ export default function Terminal() {
           newOutput += `Project not found: ${idArg}`;
           break;
         }
-        const url = projects[n].links?.[kind] || "—";
+        const url = projects[n].links?.[kind] || "-";
         newOutput += `${kind.toUpperCase()} -> ${url}`;
         break;
       }
