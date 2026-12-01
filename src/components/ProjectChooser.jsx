@@ -71,7 +71,7 @@ export default function ProjectChooser({
 
         <div className="grid gap-3 p-6 sm:grid-cols-2">
           <a
-            href={projectPage}
+            href={projectPage || undefined}
             target="_blank"
             rel="noreferrer"
             className="group rounded-xl border border-accent/50 bg-white/5 p-4 transition hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
