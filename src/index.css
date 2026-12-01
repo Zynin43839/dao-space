@@ -318,3 +318,14 @@ body {
 .project-chooser:not([open]) {
   display: none;
 }
+
+/* header section links are 23px tall, just under the 24px pointer target minimum;
+   grow the hit area without widening the bar */
+nav a[href^="#"] {
+  position: relative;
+}
+nav a[href^="#"]::after {
+  content: "";
+  position: absolute;
+  inset: -6px -6px;
+}
