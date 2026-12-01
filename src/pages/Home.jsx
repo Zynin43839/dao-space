@@ -184,10 +184,10 @@ function TechBadge({ label }) {
 // ====== drop-in replacement ======
 const Skills = () => (
   <Section id="skills" title="Skills">
-    <div className="grid md:grid-cols-2 gap-4">
+    <div className="grid md:grid-cols-2 gap-5 md:gap-6">
       {skills.map((s, i) => (
         <div key={i} className="card">
-          <h3 className="font-semibold mb-2">{s.group}</h3>
+          <h3 className="font-semibold mb-3">{s.group}</h3>
           <div className="flex flex-wrap gap-2">
             {s.items.map((it, j) => (
               <TechBadge key={j} label={it} />
@@ -204,7 +204,7 @@ const Projects = () => {
 
   return (
     <Section id="projects" title="Projects">
-      <div className="grid md:grid-cols-2 gap-6">
+      <div className="grid md:grid-cols-2 gap-5 md:gap-6">
         {projects.map((p, i) => (
           <motion.article
             key={i}
@@ -218,12 +218,12 @@ const Projects = () => {
             whileTap={{ scale: 0.995 }}
             transition={{ type: "spring", stiffness: 260, damping: 18 }}
           >
-            <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4 mb-2">
+            <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4 mb-3">
               <h3 className="text-lg md:text-xl font-semibold">{p.name}</h3>
               <span className="text-xs text-white/60">{p.period}</span>
             </div>
             <p className="text-white/80">{p.description}</p>
-            <div className="mt-3 flex flex-wrap gap-2">
+            <div className="mt-4 flex flex-wrap gap-2">
               {p.tech.map((t, k) => (
                 <span
                   key={k}
@@ -233,7 +233,7 @@ const Projects = () => {
                 </span>
               ))}
             </div>
-            <ul className="list-disc pl-5 mt-3 text-white/85 space-y-1">
+            <ul className="list-disc pl-5 mt-4 text-white/85 space-y-2">
               {p.highlights.map((h, k) => (
                 <li key={k}>{h}</li>
               ))}
@@ -289,7 +289,7 @@ const Projects = () => {
 
 const Experience = () => (
   <Section id="experience" title="Experience">
-    <div className="grid gap-4">
+    <div className="grid gap-5 md:gap-6">
       {experience.map((e, i) => (
         <div key={i} className="card">
           <div className="flex items-center justify-between">
@@ -298,7 +298,7 @@ const Experience = () => (
             </h3>
             <span className="text-xs text-white/60">{e.period}</span>
           </div>
-          <ul className="list-disc pl-5 mt-2 space-y-1 text-white/85">
+          <ul className="list-disc pl-5 mt-3 space-y-2 text-white/85">
             {e.bullets.map((b, j) => (
               <li key={j}>{b}</li>
             ))}
@@ -315,7 +315,7 @@ const Education = () => (
       <div key={i} className="card">
         <h3 className="font-semibold">{ed.degree}</h3>
         <div className="text-white/80">{ed.school}</div>
-        <ul className="list-disc pl-5 mt-2 text-white/85">
+        <ul className="list-disc pl-5 mt-3 space-y-1 text-white/85">
           {ed.extras?.map((x, j) => (
             <li key={j}>{x}</li>
           ))}
@@ -332,7 +332,7 @@ const Certification = () => (
         <h3 className="font-semibold">{cer.degree}</h3>
         <div className="text-white/80">{cer.school}</div>
         {cer.extras?.length ? (
-          <ul className="list-disc pl-5 mt-2 text-white/85">
+          <ul className="list-disc pl-5 mt-3 space-y-1 text-white/85">
             {cer.extras.map((x, j) => (
               <li key={j}>{x}</li>
             ))}
