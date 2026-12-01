@@ -28,13 +28,18 @@ export const skills = [
     ],
   },
   {
-    group: "Modelling & specification",
+    group: "Modelling",
     items: [
       "C4 model",
       "DFD (two levels)",
       "ERD & RLS",
       "Sequence diagrams",
       "Swimlanes",
+    ],
+  },
+  {
+    group: "Specification",
+    items: [
       "API contract",
       "Architecture decision records",
       "Functional & non-functional specification",
