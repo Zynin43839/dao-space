@@ -126,7 +126,7 @@ export const projects = [
     ],
     links: {
       repo: "https://github.com/Zynin43839/shared-album",
-      caseStudy: "https://oranut-keepsake.vercel.app/",
+      caseStudy: "https://shared-album-case.vercel.app/",
       app: "https://demo.keepsakestudio.workers.dev/?e=demo-2027",
     },
     chooser: {
