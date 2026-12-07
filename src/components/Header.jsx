@@ -4,8 +4,7 @@ import { FancyRouterLink } from "./FancyLink";
 
 const LINKS = [
   ["#about", "About"],
-  ["#writing", "Work"],
-  ["#projects", "Projects"],
+  ["#work", "Work"],
   ["#ai", "AI"],
   ["#experience", "Experience"],
   ["#tech", "Tech"],

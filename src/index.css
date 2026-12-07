@@ -365,3 +365,47 @@ nav a[href^="#"]::after {
   font-size: 0.92rem;
   line-height: 1.55;
 }
+
+/* Work: a list for documents, cards for systems */
+.work-group + .work-group {
+  margin-top: 44px;
+}
+.work-heading {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.work-row {
+  display: grid;
+  gap: 6px;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+@media (min-width: 768px) {
+  .work-row {
+    grid-template-columns: 190px 1fr;
+    gap: 24px;
+    align-items: start;
+  }
+}
+.work-kind {
+  padding-top: 3px;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #9d8cff;
+}
+.work-row h4 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.work-row p {
+  margin: 4px 0 0;
+  color: rgba(255, 255, 255, 0.8);
+}
+.work-note {
+  margin: 14px 0 0;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.5);
+}

@@ -199,11 +199,11 @@ const Skills = () => (
   </Section>
 );
 
-const Projects = () => {
+const Systems = () => {
   const [chooser, setChooser] = useState(null);
 
   return (
-    <Section id="projects" title="Projects">
+    <>
       <div className="grid md:grid-cols-2 gap-5 md:gap-6">
         {projects.map((p, i) => (
           <motion.article
@@ -298,27 +298,38 @@ const Projects = () => {
         appBlurb={chooser?.chooser?.app}
         appLabel={chooser?.chooser?.appLabel}
       />
-    </Section>
+    </>
   );
 };
 
-const Writing = () => (
-  <Section id="writing" title="Selected work">
-    <div className="grid md:grid-cols-2 gap-5 md:gap-6">
-      {writing.map((w, i) => (
-        <div key={i} className="card">
-          <span className="text-xs uppercase tracking-wider text-accent">
-            {w.kind}
-          </span>
-          <h3 className="font-semibold mt-1">{w.title}</h3>
-          <p className="text-white/80 mt-2">{w.detail}</p>
+const ResearchWriting = () => (
+  <div className="work-list">
+    {writing.map((w, i) => (
+      <div key={i} className="work-row">
+        <span className="work-kind">{w.kind}</span>
+        <div>
+          <h4>{w.title}</h4>
+          <p>{w.detail}</p>
         </div>
-      ))}
-    </div>
-    <p className="text-xs text-white/50 mt-4">
+      </div>
+    ))}
+    <p className="work-note">
       Client names and documents are withheld; these are the types of work and
       the part I did.
     </p>
+  </div>
+);
+
+const Work = () => (
+  <Section id="work" title="Work">
+    <div id="writing" className="work-group">
+      <h3 className="work-heading">Research &amp; writing</h3>
+      <ResearchWriting />
+    </div>
+    <div id="projects" className="work-group">
+      <h3 className="work-heading">Systems</h3>
+      <Systems />
+    </div>
   </Section>
 );
 
@@ -459,8 +470,7 @@ export default function Home() {
       <Hero />
       <About />
       <TechTrack />
-      <Writing />
-      <Projects />
+      <Work />
       <AIInWork />
       <Experience />
       <Skills />
