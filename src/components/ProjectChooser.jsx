@@ -85,7 +85,7 @@ export default function ProjectChooser({
             </span>
             <span className="mt-2 block text-sm text-white/70">
               {readBlurb ||
-                "Origin, a four-step walkthrough, a three-minute film, the measured security table and the limits. The demo credentials sit on that page."}
+                "Six rooms, a 70-second film, the measured security table and the limits. The demo credentials sit on that page."}
             </span>
             <span className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-accent">
               Open the project page <ArrowUpRight size={16} />
