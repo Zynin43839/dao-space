@@ -365,21 +365,3 @@ nav a[href^="#"]::after {
   font-size: 0.92rem;
   line-height: 1.55;
 }
-
-/* Recruiter view: hide the long sections and show the one-screen summary */
-.recruiter-summary {
-  display: none;
-}
-html.recruiter .recruiter-summary {
-  display: block;
-}
-html.recruiter #about,
-html.recruiter #skills,
-html.recruiter #projects,
-html.recruiter #writing,
-html.recruiter #experience,
-html.recruiter #tech,
-html.recruiter #education,
-html.recruiter #certification {
-  display: none;
-}

@@ -7,7 +7,7 @@ import Terminal from "./pages/Terminal";
  * One page per thing.
  *
  * The RAG-Diary case study used to live here as a second full version of the story. It
- * now lives on the project page in the BA/SA portfolio, which is the single place that
+ * now lives on the project page in the project portfolio, which is the single place that
  * holds the origin, the walkthrough, the film, the numbers and the limits. This site
  * links to it, and the old route is removed rather than kept as a stub: two addresses
  * for one story is exactly how the numbers drifted apart last time.

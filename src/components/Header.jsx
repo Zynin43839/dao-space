@@ -1,29 +1,19 @@
 import { useState } from "react";
 import { Rocket, Menu, X } from "lucide-react";
-import { FancyLink, FancyRouterLink } from "./FancyLink";
+import { FancyRouterLink } from "./FancyLink";
 
 const LINKS = [
   ["#about", "About"],
-  ["#skills", "Skills"],
+  ["#writing", "Work"],
   ["#projects", "Projects"],
-  ["#writing", "Writing"],
+  ["#ai", "AI"],
   ["#experience", "Experience"],
   ["#tech", "Tech"],
-  ["#education", "Education"],
   ["#contact", "Contact"],
 ];
 
-const CV_MAILTO = "mailto:oranut43939@gmail.com?subject=Request%20for%20CV";
-
 export default function Header() {
   const [open, setOpen] = useState(false);
-  const [compact, setCompact] = useState(false);
-
-  const toggleCompact = () => {
-    const next = !document.documentElement.classList.contains("recruiter");
-    document.documentElement.classList.toggle("recruiter", next);
-    setCompact(next);
-  };
 
   return (
     <nav className="sticky top-0 z-20 backdrop-blur bg-[rgba(7,11,26,0.65)] border-b border-white/10">
@@ -34,7 +24,7 @@ export default function Header() {
           onClick={() => setOpen(false)}
         >
           <Rocket size={18} className="opacity-80" />
-          Dao • Spacefolio
+          Oranut Suphatamat
         </a>
 
         <div className="hidden lg:flex gap-6 text-sm">
@@ -46,17 +36,6 @@ export default function Header() {
         </div>
 
         <div className="hidden lg:flex items-center gap-2">
-          <button
-            type="button"
-            className="btn-outline text-sm"
-            aria-pressed={compact}
-            onClick={toggleCompact}
-          >
-            {compact ? "Full view" : "Recruiter view"}
-          </button>
-          <FancyLink href={CV_MAILTO} className="btn-outline text-sm">
-            Request my CV
-          </FancyLink>
           <FancyRouterLink to="/terminal" className="btn">
             Warp into Terminal
           </FancyRouterLink>
@@ -88,23 +67,9 @@ export default function Header() {
               </a>
             ))}
           </div>
-          <button
-            type="button"
-            className="btn-outline mt-4 w-full"
-            aria-pressed={compact}
-            onClick={() => {
-              toggleCompact();
-              setOpen(false);
-            }}
-          >
-            {compact ? "Full view" : "Recruiter view"}
-          </button>
-          <FancyLink href={CV_MAILTO} className="btn mt-2 w-full" onClick={() => setOpen(false)}>
-            Request my CV
-          </FancyLink>
           <FancyRouterLink
             to="/terminal"
-            className="btn-outline mt-2 w-full"
+            className="btn-outline mt-4 w-full"
             onClick={() => setOpen(false)}
           >
             Warp into Terminal

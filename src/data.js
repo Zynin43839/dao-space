@@ -1,15 +1,14 @@
 export const profile = {
   name: "Oranut Suphatamat",
   nickname: "Dao",
-  title: "Research Assistant & Writer · Documentation & Systems",
   location: "Bangkok, Thailand",
   photo: "dao.png",
   greetingContainer:
     "Research into documents that hold up. Documents into systems that run. RAG-Diary has 25 documents behind it, and every requirement traces to a test case.",
   about:
     "I am a research assistant and writer with a master's in biotechnology. Since 2023 I have worked on theses, journal articles and research reports for students, researchers and clinicians, along with the statistics, translation and formatting those documents need. From 2024 to 2025 I also coordinated a small team producing learning and technical documents.\n\n" +
-    "The skills come from that work. Checking sources and reading a paper properly came from literature reviews; shaping an argument from journal articles; running and reporting statistics from thesis data analysis; citations and layout from university and journal templates; and keeping unpublished work private from handling other people's documents. Coordination added the delivery side: planning a document from outline to sign-off, keeping one version-controlled source of truth, and being the link between the writers and the people who approve the work. That is the same path a business analyst and system analyst work on: from what someone needs to a document a team can build, test and sign off from.\n\n" +
-    "I also trained as a developer at Generation Thailand's bootcamp (JSD10), the depa Digital Intelligence Bootcamp on Google Cloud, Big Data and GenAI, and the Super AI mini-hackathons, so I can read the system a specification describes and build the tools a document project needs. I am looking for a business analyst or system analyst role.",
+    "The skills come from that work. Checking sources and reading a paper properly came from literature reviews; shaping an argument from journal articles; running and reporting statistics from thesis data analysis; citations and layout from university and journal templates; and keeping unpublished work private from handling other people's documents. Coordination added the delivery side. I planned a document from outline to sign-off, kept one version-controlled source of truth, and acted as the link between the writers and the people who approve the work. That is the same path a business analyst and system analyst work on, from what someone needs to a document a team can build, test and sign off from.\n\n" +
+    "I also trained as a developer at Generation Thailand's software developer bootcamp, the depa Digital Intelligence Bootcamp on Google Cloud, Big Data and GenAI, and the Super AI mini-hackathons, so I can read the system a specification describes and build the tools a document project needs. I am looking for a business analyst or system analyst role.",
   contacts: {
     email: "oranut43939@gmail.com",
     github: "https://github.com/Zynin43839",
@@ -84,7 +83,7 @@ export const projects = [
     name: "RAG-Diary: AI diary with semantic search",
     period: "Oct 2026",
     description:
-      "Solo project, end to end. The diary finds entries by meaning and answers from them. I wrote the 25-document BA/SA set first, covering requirements, architecture, the API contract, quality requirements and the test plan, then built it on Next.js, Elysia on Node, Supabase with pgvector and Google Gemini.",
+      "This diary finds entries by meaning and answers from them. I wrote the 25-document analysis and design set first, covering requirements, architecture, the API contract, quality requirements and the test plan, then built it solo on Next.js, Elysia on Node, Supabase with pgvector and Google Gemini.",
     tech: [
       "Next.js",
       "Elysia on Node",
@@ -96,7 +95,7 @@ export const projects = [
     highlights: [
       "18 functional requirements and 8 quality requirements with numbers attached, each traced to a test case with no document left outside the matrix",
       "Every call to the external AI provider passes a consent check that the user can revoke in settings. Export and delete-all cover the PDPA obligations",
-      "Isolation is enforced in the database: four RLS policies bound to auth.uid(), and 13 of 13 checks pass",
+      "Isolation is enforced in the database by four RLS policies bound to auth.uid(), and 13 of 13 checks pass",
       "259 quality checks and 138 browser tests block every deploy, alongside 97 automated tests (78 server, 19 frontend)",
     ],
     links: {
@@ -112,48 +111,10 @@ export const projects = [
     ],
   },
   {
-    name: "Local PDF Knowledge Base",
-    period: "Nov 2026",
-    description:
-      "A local-first knowledge base over 172 technical books (30,037 pages). Page-level extraction, a SQLite FTS5 index and a CLI that returns the file and the page, with no document leaving the machine.",
-    tech: ["Python", "SQLite FTS5", "PyMuPDF"],
-    highlights: [
-      "172 books, 30,037 pages, 107,938 indexed chunks, search in 3–6 ms",
-      "Every result carries the file name and page range, so a claim can be checked",
-      "Runs offline on a laptop CPU; external APIs are optional and never see the books",
-    ],
-    links: {},
-    caseFile: [
-      ["Problem", "Reading 172 books to answer one question is not practical."],
-      ["My role", "Extraction pipeline, index, CLI and the evaluation of what was missing."],
-      ["Evidence", "28,973 segments, 463 pages without a text layer queued for OCR, 186 MB index."],
-      ["Limits", "Round 1 is keyword search; question answering over the index is the next round."],
-    ],
-  },
-  {
-    name: "Automate Trade Agent Hub",
-    period: "Jul 2026",
-    description:
-      "A research-driven trading pipeline built on Smart Money Concepts: data preparation, walk-forward validation, forward testing and a supervised live daemon. The point was a reproducible method, not a black box.",
-    tech: ["Python", "XGBoost", "SQLite", "Pandas"],
-    highlights: [
-      "~316 Python files across research, backtest, forward test and live daemon",
-      "Walk-forward cross-validation and a bootstrap reality check before anything goes live",
-      "Triple-barrier labelling, fractional differencing and an ATR-based stop",
-    ],
-    links: {},
-    caseFile: [
-      ["Problem", "Trading ideas were tested ad hoc, so a good result could not be reproduced."],
-      ["My role", "Research pipeline, validation design, backtest and the live daemon."],
-      ["Evidence", "Out-of-sample forward tests and a documented research folder over eight papers."],
-      ["Limits", "It is a research and engineering project, not financial advice or a proven strategy."],
-    ],
-  },
-  {
     name: "Thai Election Result OCR",
     period: "Mar 2026",
     description:
-      "A Super AI mini-hackathon project: turn photographed Thai election result sheets into a structured CSV, then score the extraction against labels checked by hand.",
+      "This Super AI mini-hackathon project turns photographed Thai election result sheets into a structured CSV and scores the extraction against labels checked by hand.",
     tech: ["Python", "Vision model", "Pandas"],
     highlights: [
       "197 of 197 rows exact (100%) across five hand-verified documents",
@@ -171,29 +132,10 @@ export const projects = [
     ],
   },
   {
-    name: "Microfish: AI-as-user testing",
-    period: "Nov 2026",
-    description:
-      "A testing workspace where an agent takes on a persona, uses a product like a person would, and reports what it could not do. Every run leaves a transcript, screenshots and a human-readable summary.",
-    tech: ["Python", "Playwright", "Vision model"],
-    highlights: [
-      "One loop: screenshot, list the elements, choose one action, record the result",
-      "Reports per persona and scenario with a final screenshot and summary",
-      "Found real interface problems, including a submit button that stayed active while working",
-    ],
-    links: {},
-    caseFile: [
-      ["Problem", "Manual exploratory testing misses the path a first-time user actually takes."],
-      ["My role", "Harness, prompts, personas, scenarios and the reports."],
-      ["Evidence", "Transcripts with every step and screenshot, plus a summary per run."],
-      ["Limits", "One run per scenario is a signal, not proof; an agent can also over-report."],
-    ],
-  },
-  {
     name: "HugPaw: pet supply e-commerce",
     period: "Aug 2025",
     description:
-      "A group project at Generation Thailand. The storefront sells customisable pet collars, feeders and water dispensers. I designed the user data schema, and I built session authentication, route guarding and role-based permissions.",
+      "This storefront sells customisable pet collars, feeders and water dispensers. I built it with a team at Generation Thailand, where I designed the user data schema and built session authentication, route guarding and role-based permissions.",
     tech: ["React", "Node.js/Express", "MongoDB", "Tailwind CSS", "shadcn/ui"],
     highlights: [
       "Sessions use JWT in httpOnly cookies and bcrypt-hashed passwords, so no token sits in localStorage",
@@ -215,7 +157,7 @@ export const projects = [
 
 export const techTrack = [
   {
-    name: "Super AI — three mini-hackathons",
+    name: "Super AI, three mini-hackathons",
     org: "Mar 2026",
     items: [
       "Bangkok open-data analysis: housing, tax and electricity data, 2562–2568",
@@ -224,12 +166,12 @@ export const techTrack = [
     ],
   },
   {
-    name: "depa × OpenIQ — Digital Intelligence Bootcamp",
+    name: "depa × OpenIQ, Digital Intelligence Bootcamp",
     org: "Jan 2026",
     items: ["Google Cloud, Big Data and GenAI"],
   },
   {
-    name: "Generation Thailand — Junior Software Developer Bootcamp (JSD10)",
+    name: "Generation Thailand, Junior Software Developer Bootcamp (JSD10)",
     org: "Jul–Sep 2025",
     items: [
       "HTML, CSS, JavaScript, React, Node and MongoDB",
@@ -248,7 +190,7 @@ export const writing = [
     title: "Medical thesis statistics",
     kind: "Statistics & methods",
     detail:
-      "Designed the analysis plan, cleaned the data, ran the tests and wrote the methods and results for a medical resident's thesis on internal jugular vein collapsibility and hypotension (n = 152).",
+      "Designed the analysis plan, cleaned the data, ran the tests and wrote the methods and results for a medical resident's thesis on internal jugular vein collapsibility and hypotension.",
   },
   {
     title: "Journal article, JCCT template",
@@ -266,7 +208,42 @@ export const writing = [
     title: "Thesis layout & citations",
     kind: "Template & references",
     detail:
-      "Laid out a full thesis to the CMU template: headings, tables, footnotes and the reference list.",
+      "Laid out a full thesis to the CMU template, with headings, tables, footnotes and the reference list.",
+  },
+];
+
+export const aiWork = [
+  {
+    kind: "Reading",
+    title: "OCR for scanned sources",
+    detail:
+      "Scanned theses, journal papers and official letters are read with OCR, then checked by eye with two passes at different resolutions, a diff of the disagreeing lines, and a crop for every number and date.",
+    evidence:
+      "OpenThai OCR on teacher-promotion letters; a vision model on election sheets, 197/197 rows exact.",
+  },
+  {
+    kind: "Retrieval",
+    title: "Finding evidence by meaning",
+    detail:
+      "Embeddings and a vector index turn a question into the passages that answer it, and every answer keeps the file and page it came from. In RAG-Diary the same idea works on a personal archive, with consent checked before any text leaves the server.",
+    evidence:
+      "pgvector with HNSW; a consent gate on five outbound routes; export and delete-all.",
+  },
+  {
+    kind: "Quality",
+    title: "Checking the writing",
+    detail:
+      "AI can flag a problem, but a person decides what to change. Citation libraries are checked against the source, headings and tables against the template, and prose against a text gate for undefined abbreviations, repeated sentences and punctuation habits.",
+    evidence:
+      "EndNote checks, template conformance, and the same prose gates used on this site.",
+  },
+  {
+    kind: "Build",
+    title: "Building the tool the work needs",
+    detail:
+      "When the work needs software, I build it. I have built a diary that searches by meaning and paints from mood without sending text out, an OCR workbench for official documents, and a pipeline that turns election sheets into a CSV.",
+    evidence:
+      "RAG-Diary (Next.js, Elysia, Supabase, Gemini); an OCR workbench; election OCR.",
   },
 ];
 

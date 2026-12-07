@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, MapPin, Star } from "lucide-react";
-import Header from "../components/Header";
+import { Github, Linkedin, Mail, MapPin } from "lucide-react";import Header from "../components/Header";
 import Section from "../components/Section";
 import Starfield from "../components/Starfield";
 import { FancyLink } from "../components/FancyLink";
@@ -12,6 +11,7 @@ import {
   skills,
   projects,
   techTrack,
+  aiWork,
   writing,
   experience,
   education,
@@ -30,14 +30,14 @@ const Hero = () => (
           className="grid gap-10 md:grid-cols-[1.25fr_0.75fr] items-center"
         >
           <div className="grid gap-6">
-            <span className="inline-flex items-center gap-2 text-xs md:text-sm uppercase tracking-wider text-white/70">
-              <Star size={18} className="opacity-60 shrink-0" /> {profile.title}
-            </span>
             <h1 className="text-3xl md:text-5xl font-extrabold leading-tight">
               Oranut Suphatamat (Dao)
             </h1>
             <p className="max-w-2xl text-white/80">
               {profile.greetingContainer}
+            </p>
+            <p className="text-sm text-white/60">
+              React · TypeScript · Python · PostgreSQL · Google Cloud
             </p>
 
             <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 pt-2">
@@ -56,12 +56,6 @@ const Hero = () => (
                 rel="noreferrer"
               >
                 <Linkedin size={16} /> LinkedIn
-              </FancyLink>
-              <FancyLink
-                className="btn w-full sm:w-auto"
-                href="mailto:oranut43939@gmail.com?subject=Request%20for%20CV"
-              >
-                <Mail size={16} /> Request my CV
               </FancyLink>
             </div>
 
@@ -99,51 +93,6 @@ const Hero = () => (
       </div>
     </div>
   </header>
-);
-
-const RecruiterSummary = () => (
-  <div className="recruiter-summary">
-    <Section id="summary" title="In short">
-      <div className="card grid gap-6 md:grid-cols-3">
-        <div>
-          <h3 className="font-semibold mb-2">What I do</h3>
-          <p className="text-white/80">
-            Research assistant and writer since 2023. Theses, journal articles
-            and reports for students, researchers and clinicians, plus the
-            statistics, citations and formatting they need. I trained as a
-            developer and build the tools a document project needs.
-          </p>
-        </div>
-        <div>
-          <h3 className="font-semibold mb-2">Selected work</h3>
-          <ul className="list-disc pl-5 text-white/80 space-y-1">
-            <li>RAG-Diary — 25 documents, 18 requirements, 27 test cases</li>
-            <li>Local PDF knowledge base — 172 books, nothing leaves the machine</li>
-            <li>Thai election OCR — 197/197 rows exact</li>
-          </ul>
-        </div>
-        <div>
-          <h3 className="font-semibold mb-2">Contact</h3>
-          <p className="text-white/80 mb-3">
-            Open to business analyst and system analyst roles.
-          </p>
-          <div className="flex flex-wrap gap-2">
-            <FancyLink className="btn text-sm" href={`mailto:${profile.contacts.email}`}>
-              <Mail size={16} /> Email
-            </FancyLink>
-            <FancyLink
-              className="btn-outline text-sm"
-              href={profile.contacts.linkedin}
-              target="_blank"
-              rel="noreferrer"
-            >
-              <Linkedin size={16} /> LinkedIn
-            </FancyLink>
-          </div>
-        </div>
-      </div>
-    </Section>
-  </div>
 );
 
 const About = () => (
@@ -373,6 +322,23 @@ const Writing = () => (
   </Section>
 );
 
+const AIInWork = () => (
+  <Section id="ai" title="How I use AI">
+    <div className="grid md:grid-cols-2 gap-5 md:gap-6">
+      {aiWork.map((a, i) => (
+        <div key={i} className="card">
+          <span className="text-xs uppercase tracking-wider text-accent">
+            {a.kind}
+          </span>
+          <h3 className="font-semibold mt-1">{a.title}</h3>
+          <p className="text-white/80 mt-2">{a.detail}</p>
+          <p className="text-xs text-white/50 mt-3">{a.evidence}</p>
+        </div>
+      ))}
+    </div>
+  </Section>
+);
+
 const Experience = () => (
   <Section id="experience" title="Experience">
     <div className="grid gap-5 md:gap-6">
@@ -491,13 +457,13 @@ export default function Home() {
     <div className="min-h-screen relative z-10">
       <Header />
       <Hero />
-      <RecruiterSummary />
       <About />
-      <Skills />
-      <Projects />
-      <Writing />
-      <Experience />
       <TechTrack />
+      <Writing />
+      <Projects />
+      <AIInWork />
+      <Experience />
+      <Skills />
       <Education />
       <Certification />
       <Contact />
