@@ -15,7 +15,8 @@ import Terminal from "./pages/Terminal";
 export default function App() {
   return (
     <Routes>
-      <Route path="/" element={<Home />} />
+      <Route path="/" element={<Home lang="en" />} />
+      <Route path="/th" element={<Home lang="th" />} />
       <Route path="/terminal" element={<Terminal />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>

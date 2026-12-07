@@ -1,0 +1,126 @@
+﻿import { createContext, useContext } from "react";
+import * as en from "./data";
+import * as th from "./data.th";
+
+export const CONTENT = { en, th };
+
+export const STRINGS = {
+  en: {
+    nav: {
+      about: "Summary",
+      work: "Work",
+      ai: "AI",
+      experience: "Experience",
+      tech: "Tech",
+      contact: "Contact",
+    },
+    downloadCv: "Download CV",
+    caseStudies: "Case studies",
+    chips: "Requirements · ERD & SQL · API contracts · Integration design · UAT",
+    titles: {
+      about: "Professional summary",
+      work: "Work",
+      systems: "Systems",
+      research: "Research & writing",
+      ai: "How I use AI",
+      experience: "Experience",
+      skills: "Skills",
+      education: "Education",
+      certification: "Certification",
+      tech: "Tech track",
+      contact: "Contact",
+    },
+    caseFile: "Case file",
+    caseStudy: "Case Study",
+    repo: "Repo",
+    demo: "Demo",
+    workNote:
+      "Client names and documents are withheld; these are the types of work and the part I did.",
+    contactCopy:
+      "Open to business analyst and system analyst roles, and to the occasional research or documentation project. Email or phone reaches me fastest.",
+    terminal: "Terminal view",
+    built: "Built with Vite + React + Tailwind",
+    cvPdf: "CV (PDF)",
+    langSwitch: "ไทย",
+    langHref: "/th",
+    chooser: {
+      title: "Where would you like to go?",
+      introBoth:
+        "Two ways in. Reading the project first is the better route: it explains what the app does, how it is built and where its limits are.",
+      introOne:
+        "The project page is the way in: it explains what the app does, how it is built and where its limits are.",
+      recommended: "Recommended first",
+      read: "Read the project",
+      readBlurb:
+        "Six rooms, a 70-second film, the measured security table and the limits. The demo credentials sit on that page.",
+      openPage: "Open the project page",
+      straight: "Or go straight in",
+      openApp: "Open the app",
+      appBlurb:
+        "Sign in or create an account. The shared demo account is listed on the project page.",
+      open: "Open",
+    },
+  },
+  th: {
+    nav: {
+      about: "สรุป",
+      work: "ผลงาน",
+      ai: "AI",
+      experience: "ประสบการณ์",
+      tech: "เทค",
+      contact: "ติดต่อ",
+    },
+    downloadCv: "ดาวน์โหลด CV",
+    caseStudies: "ดูผลงาน",
+    chips: "ความต้องการ · ERD และ SQL · สัญญา API · ออกแบบ integration · UAT",
+    titles: {
+      about: "สรุปโปรไฟล์",
+      work: "ผลงาน",
+      systems: "ระบบ",
+      research: "งานวิจัยและการเขียน",
+      ai: "วิธีใช้ AI",
+      experience: "ประสบการณ์",
+      skills: "ทักษะ",
+      education: "การศึกษา",
+      certification: "ใบรับรอง",
+      tech: "เส้นทางสายเทค",
+      contact: "ติดต่อ",
+    },
+    caseFile: "รายละเอียดโปรเจกต์",
+    caseStudy: "กรณีศึกษา",
+    repo: "โค้ด",
+    demo: "เดโม",
+    workNote: "ไม่เปิดเผยชื่อลูกค้าและตัวเอกสาร สิ่งที่แสดงคือประเภทงานและส่วนที่ทำ",
+    contactCopy:
+      "เปิดรับตำแหน่งนักวิเคราะห์ธุรกิจและนักวิเคราะห์ระบบ และรับงานวิจัยหรือเอกสารเป็นครั้งคราว ติดต่อทางอีเมลหรือโทรศัพท์เร็วที่สุด",
+    terminal: "มุมมอง terminal",
+    built: "สร้างด้วย Vite + React + Tailwind",
+    cvPdf: "CV (PDF)",
+    langSwitch: "EN",
+    langHref: "/",
+    chooser: {
+      title: "จะไปที่ไหนต่อ",
+      introBoth:
+        "มีสองทางเข้า อ่านหน้าโปรเจกต์ก่อนเป็นทางที่ควรเลือก เพราะอธิบายว่าแอปทำอะไร สร้างอย่างไร และมีข้อจำกัดตรงไหน",
+      introOne:
+        "เข้าได้ทางหน้าโปรเจกต์ ซึ่งอธิบายว่าแอปทำอะไร สร้างอย่างไร และมีข้อจำกัดตรงไหน",
+      recommended: "แนะนำให้อ่านก่อน",
+      read: "อ่านหน้าโปรเจกต์",
+      readBlurb:
+        "หกห้อง พร้อมฟิล์ม 70 วินาที ตารางความปลอดภัยที่วัดจริง และข้อจำกัด บัญชีเดโมอยู่ในหน้านั้น",
+      openPage: "เปิดหน้าโปรเจกต์",
+      straight: "หรือเข้าแอปเลย",
+      openApp: "เปิดแอป",
+      appBlurb: "เข้าสู่ระบบหรือสร้างบัญชี บัญชีเดโมที่ใช้ร่วมกันอยู่ในหน้าโปรเจกต์",
+      open: "เปิด",
+    },
+  },
+};
+
+export const LangContext = createContext({
+  lang: "en",
+  c: CONTENT.en,
+  s: STRINGS.en,
+});
+
+export const useLang = () => useContext(LangContext);

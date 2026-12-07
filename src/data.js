@@ -1,16 +1,23 @@
-export const profile = {
-  name: "Oranut Suphatamat",
+﻿export const profile = {
+  name: "Oranut Suphantamat (Dao)",
   nickname: "Dao",
+  role: "Business Analyst / System Analyst",
   location: "Bangkok, Thailand",
   photo: "dao.png",
   greetingContainer:
-    "Research into documents that hold up. Documents into systems that run. RAG-Diary has 25 documents behind it, and every requirement traces to a test case.",
+    "I turn business requirements into systems a team can build, test and sign off. Two recent examples: a 25-document analysis set for RAG-Diary, and a 14-table SQL design reverse engineered from a live MongoDB model.",
+  thaiSummary:
+    "ตำแหน่ง Business Analyst / System Analyst มีพื้นฐานงานให้คำปรึกษาด้านงานวิจัยและเอกสาร ตรวจแหล่งอ้างอิง วิเคราะห์สถิติด้วย SPSS และ PSPP และจัดรูปแบบงานตามแม่แบบ ผลงานเด่นคือชุดเอกสาร 25 ฉบับของ RAG-Diary และแบบจำลอง relational 14 ตารางของ HugPaw ถนัด BRD/SRS, Use Case, Traceability Matrix, ERD, SQL, API Contract และ UAT",
   about:
-    "I am a research assistant and writer with a master's in biotechnology. Since 2023 I have worked on theses, journal articles and research reports for students, researchers and clinicians, along with the statistics, translation and formatting those documents need. From 2024 to 2025 I also coordinated a small team producing learning and technical documents.\n\n" +
-    "The skills come from that work. Checking sources and reading a paper properly came from literature reviews; shaping an argument from journal articles; running and reporting statistics from thesis data analysis; citations and layout from university and journal templates; and keeping unpublished work private from handling other people's documents. Coordination added the delivery side. I planned a document from outline to sign-off, kept one version-controlled source of truth, and acted as the link between the writers and the people who approve the work. That is the same path a business analyst and system analyst work on, from what someone needs to a document a team can build, test and sign off from.\n\n" +
-    "I also trained as a developer at Generation Thailand's software developer bootcamp, the depa Digital Intelligence Bootcamp on Google Cloud, Big Data and GenAI, and the Super AI mini-hackathons, so I can read the system a specification describes and build the tools a document project needs. I am looking for a business analyst or system analyst role.",
+    "Business Analyst / System Analyst with a consulting background in academic research support since 2023. For more than 10 client projects I reviewed and checked sources, located and verified evidence, ran statistical analysis in SPSS and PSPP, and formatted deliverables to university and journal templates. The work is advisory. I tell the client what the document still needs, what the evidence can support, and what has to change before submission. I am applying for Business Analyst and System Analyst roles because that advisory habit is the part of the work I want to do full time. Reading the need, finding what is missing, and turning it into requirements, a data model and an interface is the job I am after.\n\n" +
+    "Core skills: requirements elicitation, BRD/SRS, functional and non-functional requirements, use cases, user stories with acceptance criteria, business rules, traceability matrix, process and data modelling (ERD), API contracts (OpenAPI, Postman), integration design (REST, webhook, idempotency), SQL (MySQL 8), UAT planning and change request management.\n\n" +
+    "Delivered a 25-document BA/SA set for RAG-Diary covering 18 functional and 8 non-functional requirements, 22 API endpoints and 27 test cases, with every requirement traced to a test case. Reverse engineered a live MongoDB model into an as-built ERD and designed a 14-table MySQL schema with price snapshots; wrote 10 business queries and verified index use with EXPLAIN; logged 6 defects from code review.\n\n" +
+    "Coordinated a small documentation team from outline to sign-off, maintaining version control and stakeholder approval. Works in Thai and English and available for client sites. Tools: draw.io, Postman, Figma, Git, Jira (basic), Excel, SPSS, Python, JavaScript/TypeScript, and AI/LLM work (RAG, agents).",
   contacts: {
-    email: "oranut43939@gmail.com",
+    email: "Oranut_s@kkumail.com",
+    phone: "090-296-3274",
+    phoneHref: "tel:+66902963274",
+    cv: "/cv/Oranut_Suphantamat_CV.pdf",
     github: "https://github.com/Zynin43839",
     linkedin: "https://www.linkedin.com/in/oranut-suphantamat-02225635b/",
   },
@@ -24,7 +31,7 @@ export const skills = [
       "Literature review",
       "Academic writing",
       "Editing & proofreading",
-      "Statistics (SPSS, Python)",
+      "Statistics (SPSS, PSPP, Python)",
       "Citation management (EndNote)",
       "Thai–English translation",
       "Template formatting",
@@ -54,9 +61,11 @@ export const skills = [
   {
     group: "Specification",
     items: [
-      "API contract",
+      "API contract (OpenAPI)",
+      "Integration design (webhook, idempotency)",
       "Architecture decision records",
       "Functional & non-functional specification",
+      "Forward engineering (model to DDL)",
     ],
   },
   {
@@ -67,9 +76,10 @@ export const skills = [
       "Change request log",
       "Acceptance criteria",
       "Release roadmap",
+      "Automated checks (Playwright, Vitest)",
     ],
   },
-  { group: "Languages", items: ["JavaScript", "TypeScript", "SQL (basic)", "HTML & CSS"] },
+  { group: "Languages", items: ["JavaScript", "TypeScript", "SQL (MySQL 8)", "HTML & CSS"] },
   {
     group: "Frameworks & runtime",
     items: ["React", "Node.js", "Express", "Next.js", "Elysia on Node", "Vite", "Tailwind CSS"],
@@ -135,12 +145,13 @@ export const projects = [
     name: "HugPaw: pet supply e-commerce",
     period: "Aug 2025",
     description:
-      "This storefront sells customisable pet collars, feeders and water dispensers. I built it with a team at Generation Thailand, where I designed the user data schema and built session authentication, route guarding and role-based permissions.",
-    tech: ["React", "Node.js/Express", "MongoDB", "Tailwind CSS", "shadcn/ui"],
+      "This storefront sells customisable pet collars, feeders and water dispensers. With a team at Generation Thailand I wrote the BRD/SRS for the account and order flows (7 business requirements, 25 functional requirements, 8 quality requirements, an 8-state order lifecycle and a traceability matrix), designed the user data schema, and built session authentication, route guarding and role-based permissions.",
+    tech: ["React", "Node.js/Express", "MongoDB", "MySQL 8 design", "Tailwind CSS"],
     highlights: [
+      "Reverse engineered the Mongoose models into an as-built ERD and a 14-table relational schema with snapshot pricing and generated totals",
+      "Ten business queries on MySQL 8 with six EXPLAIN plans showing which index each query uses",
+      "Logged six defects from a code review, including two password-reset endpoints that call modules nobody imported",
       "Sessions use JWT in httpOnly cookies and bcrypt-hashed passwords, so no token sits in localStorage",
-      "Signed-out visitors are redirected from the user page and the cart instead of seeing data",
-      "The API separates admin and customer roles, and every endpoint returns the same error shape",
     ],
     links: {
       demo: "https://hug-paw-ecommerce.vercel.app/",
@@ -249,13 +260,13 @@ export const aiWork = [
 
 export const experience = [
   {
-    role: "Research Assistant & Writer (Freelance)",
+    role: "Research and Statistical Consultant (Freelance)",
     org: "Remote",
     period: "Jun 2023 – Present",
     bullets: [
-      "Worked on theses, journal articles and research reports for students, researchers and clinicians.",
-      "Checked sources, shaped the argument, ran and reported statistics, and managed citations in EndNote.",
-      "Formatted final files to university and journal templates, including the CMU thesis and JCCT.",
+      "Located sources, verified citations against the original, and advised on document structure and argument.",
+      "Ran statistical analysis in SPSS and PSPP, including t-test, ANOVA, regression and reliability, and reported the results.",
+      "Formatted final files to university and journal templates and managed citations in EndNote.",
       "Handled unpublished client work under confidentiality.",
     ],
   },
@@ -325,6 +336,6 @@ export const certification = [
   {
     degree: "TOEIC (Listening & Reading)",
     school: "ETS",
-    extras: ["Score: 570 / 990", "Assessed: intermediate English proficiency"],
+    extras: ["Score: 570 / 990", "Working toward 785 (CEFR B2)", "Technical documents written in English"],
   },
 ];

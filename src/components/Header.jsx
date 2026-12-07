@@ -1,18 +1,20 @@
 import { useState } from "react";
-import { Rocket, Menu, X } from "lucide-react";
-import { FancyRouterLink } from "./FancyLink";
-
-const LINKS = [
-  ["#about", "About"],
-  ["#work", "Work"],
-  ["#ai", "AI"],
-  ["#experience", "Experience"],
-  ["#tech", "Tech"],
-  ["#contact", "Contact"],
-];
+import { Download, Rocket, Menu, X } from "lucide-react";
+import { FancyLink } from "./FancyLink";
+import { useLang } from "../i18n";
 
 export default function Header() {
+  const { c, s } = useLang();
   const [open, setOpen] = useState(false);
+
+  const links = [
+    ["#about", s.nav.about],
+    ["#work", s.nav.work],
+    ["#ai", s.nav.ai],
+    ["#experience", s.nav.experience],
+    ["#tech", s.nav.tech],
+    ["#contact", s.nav.contact],
+  ];
 
   return (
     <nav className="sticky top-0 z-20 backdrop-blur bg-[rgba(7,11,26,0.65)] border-b border-white/10">
@@ -23,21 +25,33 @@ export default function Header() {
           onClick={() => setOpen(false)}
         >
           <Rocket size={18} className="opacity-80" />
-          Oranut Suphatamat
+          {c.profile.name}
         </a>
 
         <div className="hidden lg:flex gap-6 text-sm">
-          {LINKS.map(([href, label]) => (
+          {links.map(([href, label]) => (
             <a key={href} href={href} className="hover:underline">
               {label}
             </a>
           ))}
         </div>
 
-        <div className="hidden lg:flex items-center gap-2">
-          <FancyRouterLink to="/terminal" className="btn">
-            Warp into Terminal
-          </FancyRouterLink>
+        <div className="hidden lg:flex items-center gap-3">
+          <a
+            href={s.langHref}
+            className="text-sm text-white/70 hover:text-white"
+            hrefLang={s.langHref === "/th" ? "th" : "en"}
+          >
+            {s.langSwitch}
+          </a>
+          <FancyLink
+            className="btn"
+            href={c.profile.contacts.cv}
+            download
+            aria-label={s.downloadCv}
+          >
+            <Download size={16} /> CV
+          </FancyLink>
         </div>
 
         <button
@@ -55,7 +69,7 @@ export default function Header() {
       {open ? (
         <div id="mobile-nav" className="lg:hidden container-narrow pb-4">
           <div className="flex flex-col text-sm">
-            {LINKS.map(([href, label]) => (
+            {links.map(([href, label]) => (
               <a
                 key={href}
                 href={href}
@@ -66,13 +80,21 @@ export default function Header() {
               </a>
             ))}
           </div>
-          <FancyRouterLink
-            to="/terminal"
-            className="btn-outline mt-4 w-full"
+          <a
+            href={s.langHref}
+            className="py-3 text-sm text-white/70"
             onClick={() => setOpen(false)}
           >
-            Warp into Terminal
-          </FancyRouterLink>
+            {s.langSwitch}
+          </a>
+          <FancyLink
+            className="btn-outline mt-2 w-full"
+            href={c.profile.contacts.cv}
+            download
+            onClick={() => setOpen(false)}
+          >
+            <Download size={16} /> {s.downloadCv}
+          </FancyLink>
         </div>
       ) : null}
     </nav>
