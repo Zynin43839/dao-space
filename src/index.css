@@ -329,3 +329,57 @@ nav a[href^="#"]::after {
   position: absolute;
   inset: -6px -6px;
 }
+
+/* Case file: a native disclosure inside each project card */
+.case-file {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 0 14px;
+}
+.case-file summary {
+  cursor: pointer;
+  padding: 10px 0;
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+}
+.case-file summary:hover {
+  color: #fff;
+}
+.case-file dl {
+  margin: 0 0 12px;
+  display: grid;
+  gap: 10px;
+}
+.case-file dt {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent, #9d8cff);
+}
+.case-file dd {
+  margin: 2px 0 0;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+/* Recruiter view: hide the long sections and show the one-screen summary */
+.recruiter-summary {
+  display: none;
+}
+html.recruiter .recruiter-summary {
+  display: block;
+}
+html.recruiter #about,
+html.recruiter #skills,
+html.recruiter #projects,
+html.recruiter #writing,
+html.recruiter #experience,
+html.recruiter #tech,
+html.recruiter #education,
+html.recruiter #certification {
+  display: none;
+}

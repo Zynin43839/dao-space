@@ -11,6 +11,8 @@ import {
   profile,
   skills,
   projects,
+  techTrack,
+  writing,
   experience,
   education,
   certification,
@@ -99,10 +101,59 @@ const Hero = () => (
   </header>
 );
 
+const RecruiterSummary = () => (
+  <div className="recruiter-summary">
+    <Section id="summary" title="In short">
+      <div className="card grid gap-6 md:grid-cols-3">
+        <div>
+          <h3 className="font-semibold mb-2">What I do</h3>
+          <p className="text-white/80">
+            Research assistant and writer since 2023. Theses, journal articles
+            and reports for students, researchers and clinicians, plus the
+            statistics, citations and formatting they need. I trained as a
+            developer and build the tools a document project needs.
+          </p>
+        </div>
+        <div>
+          <h3 className="font-semibold mb-2">Selected work</h3>
+          <ul className="list-disc pl-5 text-white/80 space-y-1">
+            <li>RAG-Diary — 25 documents, 18 requirements, 27 test cases</li>
+            <li>Local PDF knowledge base — 172 books, nothing leaves the machine</li>
+            <li>Thai election OCR — 197/197 rows exact</li>
+          </ul>
+        </div>
+        <div>
+          <h3 className="font-semibold mb-2">Contact</h3>
+          <p className="text-white/80 mb-3">
+            Open to business analyst and system analyst roles.
+          </p>
+          <div className="flex flex-wrap gap-2">
+            <FancyLink className="btn text-sm" href={`mailto:${profile.contacts.email}`}>
+              <Mail size={16} /> Email
+            </FancyLink>
+            <FancyLink
+              className="btn-outline text-sm"
+              href={profile.contacts.linkedin}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <Linkedin size={16} /> LinkedIn
+            </FancyLink>
+          </div>
+        </div>
+      </div>
+    </Section>
+  </div>
+);
+
 const About = () => (
   <Section id="about" title="About">
-    <div className="card">
-      <p className="text-white/85">{profile.about}</p>
+    <div className="card grid gap-4">
+      {profile.about.split("\n\n").map((paragraph, i) => (
+        <p key={i} className="text-white/85">
+          {paragraph}
+        </p>
+      ))}
     </div>
   </Section>
 );
@@ -238,6 +289,21 @@ const Projects = () => {
                 <li key={k}>{h}</li>
               ))}
             </ul>
+
+            {p.caseFile ? (
+              <details className="case-file mt-4">
+                <summary>Case file</summary>
+                <dl>
+                  {p.caseFile.map(([label, text], k) => (
+                    <div key={k}>
+                      <dt>{label}</dt>
+                      <dd>{text}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </details>
+            ) : null}
+
             <div className="mt-4 flex flex-wrap gap-3">
               {p.links.caseStudy && (
                 <button
@@ -287,6 +353,26 @@ const Projects = () => {
   );
 };
 
+const Writing = () => (
+  <Section id="writing" title="Selected work">
+    <div className="grid md:grid-cols-2 gap-5 md:gap-6">
+      {writing.map((w, i) => (
+        <div key={i} className="card">
+          <span className="text-xs uppercase tracking-wider text-accent">
+            {w.kind}
+          </span>
+          <h3 className="font-semibold mt-1">{w.title}</h3>
+          <p className="text-white/80 mt-2">{w.detail}</p>
+        </div>
+      ))}
+    </div>
+    <p className="text-xs text-white/50 mt-4">
+      Client names and documents are withheld; these are the types of work and
+      the part I did.
+    </p>
+  </Section>
+);
+
 const Experience = () => (
   <Section id="experience" title="Experience">
     <div className="grid gap-5 md:gap-6">
@@ -301,6 +387,26 @@ const Experience = () => (
           <ul className="list-disc pl-5 mt-3 space-y-2 text-white/85">
             {e.bullets.map((b, j) => (
               <li key={j}>{b}</li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </Section>
+);
+
+const TechTrack = () => (
+  <Section id="tech" title="Tech track">
+    <div className="grid gap-4">
+      {techTrack.map((t, i) => (
+        <div key={i} className="card">
+          <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
+            <h3 className="font-semibold">{t.name}</h3>
+            <span className="text-xs text-white/60">{t.org}</span>
+          </div>
+          <ul className="list-disc pl-5 mt-3 space-y-1 text-white/85">
+            {t.items.map((x, j) => (
+              <li key={j}>{x}</li>
             ))}
           </ul>
         </div>
@@ -348,8 +454,8 @@ const Contact = () => (
     <div className="card">
       <p className="text-white/80 mb-4">
         Open to business analyst and system analyst roles, and to the occasional
-        freelance documentation job. Email or LinkedIn reaches me fastest; the CV
-        request button can be used for either.
+        research or documentation project. Email or LinkedIn reaches me fastest;
+        the CV request button can be used for either.
       </p>
       <div className="flex flex-wrap gap-3">
         <FancyLink className="btn" href={`mailto:${profile.contacts.email}`}>
@@ -385,10 +491,13 @@ export default function Home() {
     <div className="min-h-screen relative z-10">
       <Header />
       <Hero />
+      <RecruiterSummary />
       <About />
       <Skills />
       <Projects />
+      <Writing />
       <Experience />
+      <TechTrack />
       <Education />
       <Certification />
       <Contact />
