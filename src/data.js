@@ -14,7 +14,7 @@
     "Delivered a 25-document BA/SA set for RAG-Diary covering 18 functional and 8 non-functional requirements, 22 API endpoints and 27 test cases, with every requirement traced to a test case. Reverse engineered a live MongoDB model into an as-built ERD and designed a 14-table MySQL schema with price snapshots; wrote 10 business queries and verified index use with EXPLAIN; logged 6 defects from code review.\n\n" +
     "Coordinated a small documentation team from outline to sign-off, maintaining version control and stakeholder approval. Works in Thai and English and available for client sites. Tools: draw.io, Postman, Figma, Git, Jira (basic), Excel, SPSS, Python, JavaScript/TypeScript, and AI/LLM work (RAG, agents).",
   contacts: {
-    email: "Oranut_s@kkumail.com",
+    email: "oranut43839@gmail.com",
     phone: "090-296-3274",
     phoneHref: "tel:+66902963274",
     cv: "/cv/Oranut_Suphantamat_CV.pdf",

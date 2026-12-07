@@ -14,7 +14,7 @@
     "ส่งมอบชุดเอกสาร BA/SA ของ RAG-Diary 25 ฉบับ ครอบคลุม Functional Requirement 18 ข้อ, Non-functional Requirement 8 ข้อ, API 22 endpoints และ Test Case 27 กรณี โดยทุกความต้องการโยงถึงกรณีทดสอบ ถอดแบบจำลอง MongoDB เป็น ERD ตามสภาพจริงและออกแบบตาราง MySQL 14 ตารางที่เก็บ Snapshot ราคา เขียนคำสั่ง SQL 10 ชุดและตรวจการใช้ index ด้วย EXPLAIN รวมถึงพบบกพร่อง 6 ข้อจากการรีวิวโค้ด\n\n" +
     "ประสานทีมเอกสารขนาดเล็กตั้งแต่โครงร่างจนถึงการอนุมัติ ด้วย version control และการลงนามจากผู้มีส่วนได้ส่วนเสีย ทำงานได้ทั้งภาษาไทยและอังกฤษ พร้อมเดินทางไปไซต์ลูกค้า เครื่องมือที่ใช้ ได้แก่ draw.io, Postman, Figma, Git, Jira (พื้นฐาน), Excel, SPSS, Python, JavaScript/TypeScript และงาน AI/LLM (RAG, agents)",
   contacts: {
-    email: "Oranut_s@kkumail.com",
+    email: "oranut43839@gmail.com",
     phone: "090-296-3274",
     phoneHref: "tel:+66902963274",
     cv: "/cv/Oranut_Suphantamat_CV.pdf",
