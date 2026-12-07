@@ -7,7 +7,7 @@ export const profile = {
   greetingContainer:
     "I came to software from a biotechnology master's, through Generation Thailand's developer programme. I write the requirements and the models before the code: use cases, ERD, DFD, the API contract, and quality requirements with numbers attached. Then I build what I specified. RAG-Diary has 25 documents behind it, and every requirement traces to a test case.",
   about:
-    "I work as a business analyst and system analyst alongside development. I elicit requirements, write acceptance criteria in Given/When/Then form, model the process and the data, and turn quality requirements into numbers. Each requirement goes into a traceability matrix with the screen, the endpoint and the test case it belongs to. I build with React, Node.js/Express and TypeScript, so the documents describe a system that runs. Recent work includes RAG-Diary, with 15 functional requirements, 8 quality requirements and 24 test cases across 25 documents, and HugPaw, where I designed the user data schema and the session security. I am looking for a business analyst or system analyst role.",
+    "I work as a business analyst and system analyst alongside development. I elicit requirements, write acceptance criteria in Given/When/Then form, model the process and the data, and turn quality requirements into numbers. Each requirement goes into a traceability matrix with the screen, the endpoint and the test case it belongs to. I build with React, Node.js/Express and TypeScript, so the documents describe a system that runs. Recent work includes RAG-Diary, with 18 functional requirements, 8 quality requirements and 27 test cases across 25 documents, and HugPaw, where I designed the user data schema and the session security. I am looking for a business analyst or system analyst role.",
   contacts: {
     email: "oranut43939@gmail.com",
     github: "https://github.com/Zynin43839",
@@ -95,45 +95,15 @@ export const projects = [
       "Google Gemini",
     ],
     highlights: [
-      "15 functional requirements and 8 quality requirements with numbers attached, each traced to a test case with no document left outside the matrix",
+      "18 functional requirements and 8 quality requirements with numbers attached, each traced to a test case with no document left outside the matrix",
       "Every call to the external AI provider passes a consent check that the user can revoke in settings. Export and delete-all cover the PDPA obligations",
       "Isolation is enforced in the database: four RLS policies bound to auth.uid(), and 13 of 13 checks pass",
-      "253 quality checks and 108 browser tests block every deploy, alongside 78 automated tests (59 server, 19 frontend)",
+      "259 quality checks and 138 browser tests block every deploy, alongside 97 automated tests (78 server, 19 frontend)",
     ],
     links: {
       repo: "https://github.com/Zynin43839/rag-diary",
       caseStudy: "https://oranut-blueprint.vercel.app/",
       app: "https://rag-diary-app.vercel.app",
-    },
-  },
-  {
-    name: "The Shared Album: guest photo album",
-    period: "Nov 2026",
-    description:
-      "A solo project. Guests upload from their own phone under their name during one event, and the host downloads the whole album afterwards. I designed the failure cases first: no signal, a closed tab, a HEIC file that will not open. The delivery came with a 25-document BA/SA set.",
-    tech: [
-      "Cloudflare Workers",
-      "R2",
-      "Durable Objects",
-      "Vanilla JS",
-      "Service Worker",
-      "GitHub Actions",
-    ],
-    highlights: [
-      "40 quality checks, 30 unit and 22 browser tests sit behind one gate that blocks a deploy",
-      "Every file is prepared in the browser: EXIF-safe resize, HEIC conversion, and an IndexedDB queue that survives a closed tab",
-      "An offline shell precaches every module, and a 7-point uptime probe runs every 30 minutes",
-    ],
-    links: {
-      repo: "https://github.com/Zynin43839/shared-album",
-      caseStudy: "https://shared-album-case.vercel.app/",
-      app: "https://demo.keepsakestudio.workers.dev/?e=demo-2027",
-    },
-    chooser: {
-      name: "The Shared Album",
-      read: "Origin, the four-step walkthrough, five screenshots from the running app, the measured security table and seven limits.",
-      app: "Open the public demo album. It is a separate deployment with its own bucket and the code is on the project page.",
-      appLabel: "the demo album",
     },
   },
 ];
