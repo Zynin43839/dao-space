@@ -35,9 +35,9 @@ export const STRINGS = {
     repo: "Repo",
     demo: "Demo",
     workNote:
-      "Client names and documents are withheld; these are the types of work and the part I did.",
+      "Client names and documents stay private. What is shown here is the type of work and the part of it I did.",
     contactCopy:
-      "Open to business analyst and system analyst roles, and to the occasional research or documentation project. Email or phone reaches me fastest.",
+      "Open to business analyst and system analyst roles, and to occasional research or documentation work. Email or phone reaches me fastest.",
     terminal: "Terminal view",
     built: "Built with Vite + React + Tailwind",
     cvPdf: "CV (PDF)",
@@ -92,7 +92,7 @@ export const STRINGS = {
     demo: "เดโม",
     workNote: "ไม่เปิดเผยชื่อลูกค้าและตัวเอกสาร สิ่งที่แสดงคือประเภทงานและส่วนที่ทำ",
     contactCopy:
-      "เปิดรับตำแหน่งนักวิเคราะห์ธุรกิจและนักวิเคราะห์ระบบ และรับงานวิจัยหรือเอกสารเป็นครั้งคราว ติดต่อทางอีเมลหรือโทรศัพท์เร็วที่สุด",
+      "เปิดรับตำแหน่งนักวิเคราะห์ธุรกิจและนักวิเคราะห์ระบบ และรับงานวิจัยหรืองานเอกสารเป็นครั้งคราว ติดต่อทางอีเมลหรือโทรศัพท์ได้เร็วที่สุด",
     terminal: "มุมมอง terminal",
     built: "สร้างด้วย Vite + React + Tailwind",
     cvPdf: "CV (PDF)",

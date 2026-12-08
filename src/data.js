@@ -5,14 +5,14 @@
   location: "Bangkok, Thailand",
   photo: "dao.png",
   greetingContainer:
-    "I turn business requirements into systems a team can build, test and sign off. Two recent examples: a 25-document analysis set for RAG-Diary, and a 14-table SQL design reverse engineered from a live MongoDB model.",
+    "A requirement earns its keep when a team can build from it and test against it. That is what the work below is for, a 25-document analysis set for RAG-Diary and a 14-table relational design reverse engineered from a live MongoDB model.",
   thaiSummary:
-    "ตำแหน่ง Business Analyst / System Analyst มีพื้นฐานงานให้คำปรึกษาด้านงานวิจัยและเอกสาร ตรวจแหล่งอ้างอิง วิเคราะห์สถิติด้วย SPSS และ PSPP และจัดรูปแบบงานตามแม่แบบ ผลงานเด่นคือชุดเอกสาร 25 ฉบับของ RAG-Diary และแบบจำลอง relational 14 ตารางของ HugPaw ถนัด BRD/SRS, Use Case, Traceability Matrix, ERD, SQL, API Contract และ UAT",
+    "งานที่รับคือการช่วยตัดสินว่าเอกสารหรือระบบที่ถืออยู่ยังขาดอะไร ตั้งแต่ปี 2566 ทำงานมากกว่า 10 โปรเจกต์ ทั้งตรวจแหล่งอ้างอิงเทียบกับต้นฉบับ วิเคราะห์สถิติด้วย SPSS และ PSPP และจัดรูปแบบตามแม่แบบของมหาวิทยาลัยหรือวารสาร ผลงานที่อ้างอิงได้คือชุดเอกสารวิเคราะห์ 25 ฉบับของ RAG-Diary และแบบจำลองข้อมูล 14 ตารางของ HugPaw ที่แปลงจาก MongoDB งานที่ถนัดคือ BRD/SRS, Use Case, Traceability Matrix, ERD, SQL, API Contract และ UAT",
   about:
-    "Business Analyst / System Analyst with a consulting background in academic research support since 2023. For more than 10 client projects I reviewed and checked sources, located and verified evidence, ran statistical analysis in SPSS and PSPP, and formatted deliverables to university and journal templates. The work is advisory. I tell the client what the document still needs, what the evidence can support, and what has to change before submission. I am applying for Business Analyst and System Analyst roles because that advisory habit is the part of the work I want to do full time. Reading the need, finding what is missing, and turning it into requirements, a data model and an interface is the job I am after.\n\n" +
-    "Core skills: requirements elicitation, BRD/SRS, functional and non-functional requirements, use cases, user stories with acceptance criteria, business rules, traceability matrix, process and data modelling (ERD), API contracts (OpenAPI, Postman), integration design (REST, webhook, idempotency), SQL (MySQL 8), UAT planning and change request management.\n\n" +
-    "Delivered a 25-document BA/SA set for RAG-Diary covering 18 functional and 8 non-functional requirements, 22 API endpoints and 27 test cases, with every requirement traced to a test case. Reverse engineered a live MongoDB model into an as-built ERD and designed a 14-table MySQL schema with price snapshots; wrote 10 business queries and verified index use with EXPLAIN; logged 6 defects from code review.\n\n" +
-    "Coordinated a small documentation team from outline to sign-off, maintaining version control and stakeholder approval. Works in Thai and English and available for client sites. Tools: draw.io, Postman, Figma, Git, Jira (basic), Excel, SPSS, Python, JavaScript/TypeScript, and AI/LLM work (RAG, agents).",
+    "The work is advisory. A client arrives with a document, a system or a claim, and the first task is to establish what the evidence can carry and what it cannot. Across more than ten client projects since 2023 that has meant checking sources against the original, running the statistics in SPSS and PSPP, and formatting the result to a university or journal template. The advice stays specific because a document that fails review costs more than one that arrives late.\n\n" +
+    "Business analysis applies the same habit earlier, before anything is built. Reading a need, finding the gap in it, and turning both into requirements, a data model and an interface decides whether a system can be built at all. That is the part of the work worth doing full time.\n\n" +
+    "The evidence sits in the artefacts. For RAG-Diary the analysis set runs to 25 documents covering 18 functional and 8 non-functional requirements, 22 API endpoints and 27 test cases, with every requirement traced to a test case. For HugPaw a live MongoDB model was reverse engineered into an as-built ERD, then normalised into a 14-table MySQL schema that keeps price snapshots, and ten business queries were written with index use verified by EXPLAIN.\n\n" +
+    "Delivery runs from outline to sign-off, with version control and recorded stakeholder approval, in Thai and English, and with travel to client sites. The toolset stays small on purpose: draw.io for process and data diagrams, Postman for API contracts, Figma for wireframes, Git for version control, and Excel and SPSS for the numbers.",
   contacts: {
     email: "oranut43839@gmail.com",
     phone: "090-296-3274",
@@ -93,7 +93,7 @@ export const projects = [
     name: "RAG-Diary: AI diary with semantic search",
     period: "Oct 2026",
     description:
-      "This diary finds entries by meaning and answers from them. I wrote the 25-document analysis and design set first, covering requirements, architecture, the API contract, quality requirements and the test plan, then built it solo on Next.js, Elysia on Node, Supabase with pgvector and Google Gemini.",
+      "A diary that finds an entry by what it means rather than by the words it used, and answers questions from the entries themselves. The analysis and design set came first, 25 documents covering requirements, architecture, the API contract, quality requirements and the test plan. The system was then built solo on Next.js, Elysia on Node, Supabase with pgvector and Google Gemini.",
     tech: [
       "Next.js",
       "Elysia on Node",
@@ -124,7 +124,7 @@ export const projects = [
     name: "Thai Election Result OCR",
     period: "Mar 2026",
     description:
-      "This Super AI mini-hackathon project turns photographed Thai election result sheets into a structured CSV and scores the extraction against labels checked by hand.",
+      "A Super AI mini-hackathon project that turns a photographed Thai election result sheet into a structured CSV, with the extraction scored against labels checked by hand.",
     tech: ["Python", "Vision model", "Pandas"],
     highlights: [
       "197 of 197 rows exact (100%) across five hand-verified documents",
@@ -145,7 +145,7 @@ export const projects = [
     name: "HugPaw: pet supply e-commerce",
     period: "Aug 2025",
     description:
-      "This storefront sells customisable pet collars, feeders and water dispensers. With a team at Generation Thailand I wrote the BRD/SRS for the account and order flows (7 business requirements, 25 functional requirements, 8 quality requirements, an 8-state order lifecycle and a traceability matrix), designed the user data schema, and built session authentication, route guarding and role-based permissions.",
+      "A storefront for customisable pet collars, feeders and water dispensers, built with a team at Generation Thailand. The BRD/SRS for the account and order flows came out of that team work and covers 7 business requirements, 25 functional requirements, 8 quality requirements, an 8-state order lifecycle and a traceability matrix. My own part was the user data schema, session authentication, route guarding and role-based permissions.",
     tech: ["React", "Node.js/Express", "MongoDB", "MySQL 8 design", "Tailwind CSS"],
     highlights: [
       "Reverse engineered the Mongoose models into an as-built ERD and a 14-table relational schema with snapshot pricing and generated totals",
@@ -228,7 +228,7 @@ export const aiWork = [
     kind: "Reading",
     title: "OCR for scanned sources",
     detail:
-      "Scanned theses, journal papers and official letters are read with OCR, then checked by eye with two passes at different resolutions, a diff of the disagreeing lines, and a crop for every number and date.",
+      "Scanned theses, journal papers and official letters are read with OCR, then checked by eye at two different resolutions, with a diff over the lines that disagree and a crop of every number and date.",
     evidence:
       "OpenThai OCR on teacher-promotion letters; a vision model on election sheets, 197/197 rows exact.",
   },
