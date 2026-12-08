@@ -31,7 +31,7 @@ const Hero = () => {
             className="grid gap-10 md:grid-cols-[1.25fr_0.75fr] items-center"
           >
             <div className="grid gap-6">
-              <p className="text-xs sm:text-sm uppercase tracking-[0.2em] text-accent">
+              <p className="text-sm uppercase tracking-[0.2em] text-accent">
                 {c.profile.role}
               </p>
               <h1 className="text-3xl md:text-5xl font-extrabold leading-tight">
@@ -251,12 +251,12 @@ const Systems = () => {
           >
             <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4 mb-3">
               <h3 className="text-lg md:text-xl font-semibold">{p.name}</h3>
-              <span className="text-xs text-white/60">{p.period}</span>
+              <span className="text-sm text-white/60">{p.period}</span>
             </div>
             <p className="text-white/80">{p.description}</p>
             <div className="mt-4 flex flex-wrap gap-2">
               {p.tech.map((t, k) => (
-                <span key={k} className="px-2 py-1 rounded-md bg-white/10 text-xs">
+                <span key={k} className="px-2 py-1 rounded-md bg-white/10 text-sm">
                   {t}
                 </span>
               ))}
@@ -365,10 +365,10 @@ const AIInWork = () => {
       <div className="grid md:grid-cols-2 gap-5 md:gap-6">
         {c.aiWork.map((a, i) => (
           <div key={i} className="card">
-            <span className="text-xs uppercase tracking-wider text-accent">{a.kind}</span>
+            <span className="text-sm uppercase tracking-wider text-accent">{a.kind}</span>
             <h3 className="font-semibold mt-1">{a.title}</h3>
             <p className="text-white/80 mt-2">{a.detail}</p>
-            <p className="text-xs text-white/50 mt-3">{a.evidence}</p>
+            <p className="text-sm text-white/70 mt-3">{a.evidence}</p>
           </div>
         ))}
       </div>
@@ -388,7 +388,7 @@ const Experience = () => {
               <h3 className="font-semibold">
                 {e.role} • <span className="opacity-80">{e.org}</span>
               </h3>
-              <span className="text-xs text-white/60">{e.period}</span>
+              <span className="text-sm text-white/60">{e.period}</span>
             </div>
             <ul className="list-disc pl-5 mt-3 space-y-2 text-white/85">
               {e.bullets.map((b, j) => (
@@ -412,7 +412,7 @@ const TechTrack = () => {
           <div key={i} className="card">
             <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
               <h3 className="font-semibold">{t.name}</h3>
-              <span className="text-xs text-white/60">{t.org}</span>
+              <span className="text-sm text-white/60">{t.org}</span>
             </div>
             <ul className="list-disc pl-5 mt-3 space-y-1 text-white/85">
               {t.items.map((x, j) => (

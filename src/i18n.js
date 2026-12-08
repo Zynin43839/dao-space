@@ -9,7 +9,7 @@ export const STRINGS = {
     nav: {
       about: "Summary",
       work: "Work",
-      ai: "AI",
+      ai: "AI at work",
       experience: "Experience",
       tech: "Tech",
       contact: "Contact",
@@ -65,7 +65,7 @@ export const STRINGS = {
     nav: {
       about: "สรุป",
       work: "ผลงาน",
-      ai: "AI",
+      ai: "การใช้ AI",
       experience: "ประสบการณ์",
       tech: "เทค",
       contact: "ติดต่อ",
