@@ -8,7 +8,7 @@ export const STRINGS = {
   en: {
     nav: {
       about: "Summary",
-      work: "Work",
+      work: "Project",
       ai: "AI at work",
       experience: "Experience",
       tech: "Tech",
@@ -19,7 +19,7 @@ export const STRINGS = {
     chips: "Requirements · ERD & SQL · API contracts · Integration design · UAT",
     titles: {
       about: "Professional summary",
-      work: "Work",
+      work: "Project",
       systems: "Systems",
       research: "Research & writing",
       ai: "How I use AI",
@@ -64,7 +64,7 @@ export const STRINGS = {
   th: {
     nav: {
       about: "สรุป",
-      work: "ผลงาน",
+      work: "โปรเจกต์",
       ai: "การใช้ AI",
       experience: "ประสบการณ์",
       tech: "เทค",
@@ -75,7 +75,7 @@ export const STRINGS = {
     chips: "ความต้องการ · ERD และ SQL · สัญญา API · ออกแบบ integration · UAT",
     titles: {
       about: "สรุปโปรไฟล์",
-      work: "ผลงาน",
+      work: "โปรเจกต์",
       systems: "ระบบ",
       research: "งานวิจัยและการเขียน",
       ai: "วิธีใช้ AI",

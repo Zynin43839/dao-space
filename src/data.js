@@ -5,13 +5,13 @@
   location: "Bangkok, Thailand",
   photo: "dao.png",
   greetingContainer:
-    "A requirement earns its keep when a team can build from it and test against it. That is what the work below is for, a 25-document analysis set for RAG-Diary and a 14-table relational design reverse engineered from a live MongoDB model.",
+    "A requirement earns its keep when a team can build from it and test against it. That is what the work below is for. It shows a 25-document analysis set for RAG-Diary and a 14-table relational design reverse-engineered from a live MongoDB model.",
   thaiSummary:
     "งานที่รับคือการช่วยตัดสินว่าเอกสารหรือระบบที่ถืออยู่ยังขาดอะไร ตั้งแต่ปี 2566 ทำงานมากกว่า 10 โปรเจกต์ ทั้งตรวจแหล่งอ้างอิงเทียบกับต้นฉบับ วิเคราะห์สถิติด้วย SPSS และ PSPP และจัดรูปแบบตามแม่แบบของมหาวิทยาลัยหรือวารสาร ผลงานที่อ้างอิงได้คือชุดเอกสารวิเคราะห์ 25 ฉบับของ RAG-Diary และแบบจำลองข้อมูล 14 ตารางของ HugPaw ที่แปลงจาก MongoDB งานที่ถนัดคือ BRD/SRS, Use Case, Traceability Matrix, ERD, SQL, API Contract และ UAT",
   about:
     "The work is advisory. A client arrives with a document, a system or a claim, and the first task is to establish what the evidence can carry and what it cannot. Across more than ten client projects since 2023 that has meant checking sources against the original, running the statistics in SPSS and PSPP, and formatting the result to a university or journal template. The advice stays specific because a document that fails review costs more than one that arrives late.\n\n" +
     "Business analysis applies the same habit earlier, before anything is built. Reading a need, finding the gap in it, and turning both into requirements, a data model and an interface decides whether a system can be built at all. That is the part of the work worth doing full time.\n\n" +
-    "The evidence sits in the artefacts. For RAG-Diary the analysis set runs to 25 documents covering 18 functional and 8 non-functional requirements, 22 API endpoints and 27 test cases, with every requirement traced to a test case. For HugPaw a live MongoDB model was reverse engineered into an as-built ERD, then normalised into a 14-table MySQL schema that keeps price snapshots, and ten business queries were written with index use verified by EXPLAIN.\n\n" +
+    "The evidence sits in the artefacts. For RAG-Diary the analysis set runs to 25 documents covering 19 functional and 8 non-functional requirements, 24 API endpoints and 29 test cases, with every requirement traced to a test case. For HugPaw a live MongoDB model was reverse engineered into an as-built ERD, then normalised into a 14-table MySQL schema that keeps price snapshots, and ten business queries were written with index use verified by EXPLAIN.\n\n" +
     "Delivery runs from outline to sign-off, with version control and recorded stakeholder approval, in Thai and English, and with travel to client sites. The toolset stays small on purpose: draw.io for process and data diagrams, Postman for API contracts, Figma for wireframes, Git for version control, and Excel and SPSS for the numbers.",
   contacts: {
     email: "oranut43839@gmail.com",
@@ -93,7 +93,7 @@ export const projects = [
     name: "RAG-Diary: AI diary with semantic search",
     period: "Oct 2026",
     description:
-      "A diary that finds an entry by what it means rather than by the words it used, and answers questions from the entries themselves. The analysis and design set came first, 25 documents covering requirements, architecture, the API contract, quality requirements and the test plan. The system was then built solo on Next.js, Elysia on Node, Supabase with pgvector and Google Gemini.",
+      "A diary that finds an entry by what it means rather than by exact keywords, and answers questions from the entries themselves. The analysis and design set came first, 25 documents covering requirements, architecture, the API contract, quality requirements and the test plan. The system was then built solo on Next.js, Elysia on Node, Supabase with pgvector and Google Gemini.",
     tech: [
       "Next.js",
       "Elysia on Node",
@@ -103,10 +103,10 @@ export const projects = [
       "Google Gemini",
     ],
     highlights: [
-      "18 functional requirements and 8 quality requirements with numbers attached, each traced to a test case with no document left outside the matrix",
+      "19 functional requirements and 8 quality requirements with numbers attached, each traced to a test case with no document left outside the matrix",
       "Every call to the external AI provider passes a consent check that the user can revoke in settings. Export and delete-all cover the PDPA obligations",
-      "Isolation is enforced in the database by four RLS policies bound to auth.uid(), and 13 of 13 checks pass",
-      "259 quality checks and 138 browser tests block every deploy, alongside 97 automated tests (78 server, 19 frontend)",
+      "Isolation is enforced in the database by eleven RLS policies bound to auth.uid(), and 13 of 13 checks pass",
+      "259 quality checks and 138 browser tests block every deploy, alongside 113 automated tests (89 server, 24 frontend)",
     ],
     links: {
       repo: "https://github.com/Zynin43839/rag-diary",
@@ -116,8 +116,36 @@ export const projects = [
     caseFile: [
       ["Problem", "Notes scattered across apps; exact-word search fails when the words are forgotten."],
       ["My role", "Requirements, models, API contract, test plan and the build, solo."],
-      ["Evidence", "25 documents, 18 delivered FRs, 22 endpoints, 27 test cases, 259 gate checks."],
+      ["Evidence", "25 documents, 19 delivered FRs, 24 endpoints, 29 test cases, 259 gate checks."],
       ["Limits", "UAT has not run with outside testers; the public demo sends only sample text to the AI provider."],
+    ],
+  },
+  {
+    name: "Shared Album: link-based event photo album",
+    period: "Nov–Dec 2026",
+    description:
+      "A link-based photo album designed to support up to 650 guests on Cloudflare Workers. Guests join with one link and an event code, with no account, and shoot or pick photos on their phone; files are resized, stripped of location data and queued on the device until the upload succeeds. Hosts get a searchable album, framed photos, a four-shot strip and an A5 thank-you card. I produced a 25-document BA/SA set and the working app solo; real use was 8 friends sharing 25 photos and 1 video in November 2026, not a 650-guest event.",
+    tech: ["Cloudflare Workers", "R2", "Durable Objects", "Google Drive API", "JavaScript"],
+    highlights: [
+      "18 functional and 12 non-functional requirements, 11 user stories, 9 use cases, 25 test cases and 7 UAT scenarios run on real Android and iOS devices, with a 49-check local gate passing on 21 Dec 2026",
+      "Guests join with one link and an event code; browser-side resizing, EXIF removal, HEIC to JPEG conversion and an IndexedDB queue that resumes after a closed tab",
+      "Single framed photo, four-photo strip and A5 thank-you card downloads; no ZIP or whole-album download",
+      "The Google Drive archive has run and archived files into Google Drive",
+    ],
+    links: {
+      demo: "https://portfolio.keepsakestudio.workers.dev/?e=demo-2027",
+      caseStudy: "https://shared-album-case.vercel.app/en/",
+      repo: "https://github.com/Zynin43839/shared-album",
+    },
+    chooser: {
+      name: "Shared Album",
+      read: "The case study explains what the album does, how it is built on Cloudflare Workers and where its limits are.",
+    },
+    caseFile: [
+      ["Problem", "Guests at one event need to share photos from their phones without installing an app or creating an account."],
+      ["My role", "Requirements, data model, API contract, test plan, UAT scenarios and the build, solo."],
+      ["Evidence", "25 registered documents, 18 functional and 12 non-functional requirements, 25 test cases, 7 UAT scenarios and a 49-check gate."],
+      ["Limits", "Designed to support up to 650 guests, not tested at that scale; real use was 8 friends in November 2026. No guest delete or moderation, no ZIP download."],
     ],
   },
   {
@@ -145,7 +173,7 @@ export const projects = [
     name: "HugPaw: pet supply e-commerce",
     period: "Aug 2025",
     description:
-      "A storefront for customisable pet collars, feeders and water dispensers, built with a team at Generation Thailand. The BRD/SRS for the account and order flows came out of that team work and covers 7 business requirements, 25 functional requirements, 8 quality requirements, an 8-state order lifecycle and a traceability matrix. My own part was the user data schema, session authentication, route guarding and role-based permissions.",
+      "A storefront for customisable pet collars, feeders and water dispensers, built with a team at Generation Thailand. My part was the storefront pages, session authentication with JWT in HTTP-only cookies and bcrypt-hashed passwords, route guarding and role-based permissions across user pages and the cart, and the user data schema and navigation flow. After the camp I wrote a BRD and SRS from the shipped code as an individual analysis, covering 7 business requirements, 25 functional requirements, 8 quality requirements, an 8-state order lifecycle and a traceability matrix.",
     tech: ["React", "Node.js/Express", "MongoDB", "MySQL 8 design", "Tailwind CSS"],
     highlights: [
       "Reverse engineered the Mongoose models into an as-built ERD and a 14-table relational schema with snapshot pricing and generated totals",
@@ -159,7 +187,7 @@ export const projects = [
     },
     caseFile: [
       ["Problem", "A storefront needs accounts, roles and a cart without leaking one user's data to another."],
-      ["My role", "User data schema, session authentication, route guards and role permissions."],
+      ["My role", "Storefront pages, session authentication, route guarding and role permissions, and the user data schema and navigation flow."],
       ["Evidence", "Deployed demo and a shared repository with the group."],
       ["Limits", "A group project, so the parts I did not build are not mine to describe."],
     ],
@@ -171,7 +199,7 @@ export const techTrack = [
     name: "Super AI, three mini-hackathons",
     org: "Mar 2026",
     items: [
-      "Bangkok open-data analysis: housing, tax and electricity data, 2562–2568",
+      "Bangkok open-data analysis: housing, tax and electricity data, 2019–2025",
       "Election-result OCR: 197/197 rows exact (100%) across five hand-checked documents",
       "Store knowledge-base QA: customer questions answered from product, policy and store documents",
     ],
@@ -290,7 +318,7 @@ export const education = [
     extras: [
       "GPA: 3.11",
       "Graduated: July 2022",
-      "Faculty: Biotechnology",
+      "Faculty: Technology",
       "Thesis: Biochemical methane potential of sugarcane leaves and the specific methanogenic activity of unacclimatised and acclimatised anaerobic mixed cultures in cow dung and rumen fluid",
     ],
   },
@@ -300,7 +328,7 @@ export const education = [
     extras: [
       "GPA: 2.94",
       "Graduated: June 2020",
-      "Faculty: Biotechnology",
+      "Faculty: Technology",
       "Project: Comparison of the ELISA technique and a selective medium for detecting bacterial fruit blotch caused by Acidovorax citrulli",
     ],
   },
@@ -339,3 +367,4 @@ export const certification = [
     extras: ["Score: 570 / 990", "Working toward 785 (CEFR B2)", "Technical documents written in English"],
   },
 ];
+

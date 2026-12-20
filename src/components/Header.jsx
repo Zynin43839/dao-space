@@ -1,6 +1,5 @@
 import { useState } from "react";
-import { Download, Rocket, Menu, X } from "lucide-react";
-import { FancyLink } from "./FancyLink";
+import { Rocket, Menu, X } from "lucide-react";
 import { useLang } from "../i18n";
 
 export default function Header() {
@@ -44,14 +43,6 @@ export default function Header() {
           >
             {s.langSwitch}
           </a>
-          <FancyLink
-            className="btn"
-            href={c.profile.contacts.cv}
-            download
-            aria-label={s.downloadCv}
-          >
-            <Download size={16} /> CV
-          </FancyLink>
         </div>
 
         <button
@@ -87,14 +78,6 @@ export default function Header() {
           >
             {s.langSwitch}
           </a>
-          <FancyLink
-            className="btn-outline mt-2 w-full"
-            href={c.profile.contacts.cv}
-            download
-            onClick={() => setOpen(false)}
-          >
-            <Download size={16} /> {s.downloadCv}
-          </FancyLink>
         </div>
       ) : null}
     </nav>

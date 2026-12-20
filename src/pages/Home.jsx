@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import {
-  Download,
   FolderOpen,
   Github,
   Linkedin,
@@ -41,9 +40,6 @@ const Hero = () => {
               <p className="text-sm text-white/60">{s.chips}</p>
 
               <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 pt-2">
-                <FancyLink className="btn w-full sm:w-auto" href={c.profile.contacts.cv} download>
-                  <Download size={16} /> {s.downloadCv}
-                </FancyLink>
                 <FancyLink className="btn-outline w-full sm:w-auto" href="#work">
                   <FolderOpen size={16} /> {s.caseStudies}
                 </FancyLink>
@@ -481,9 +477,6 @@ const Contact = () => {
           </FancyLink>
           <FancyLink className="btn-outline" href={c.profile.contacts.phoneHref}>
             <Phone size={16} /> {c.profile.contacts.phone}
-          </FancyLink>
-          <FancyLink className="btn-outline" href={c.profile.contacts.cv} download>
-            <Download size={16} /> {s.cvPdf}
           </FancyLink>
           <FancyLink
             className="btn-outline"
