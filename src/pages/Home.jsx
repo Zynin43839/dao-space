@@ -210,6 +210,9 @@ const Skills = () => {
 
   return (
     <Section id="skills" title={s.titles.skills}>
+      {s.skillsIntro ? (
+        <p className="text-white/80 mb-5 max-w-3xl">{s.skillsIntro}</p>
+      ) : null}
       <div className="grid md:grid-cols-2 gap-5 md:gap-6">
         {c.skills.map((group, i) => (
           <div key={i} className="card">
@@ -257,12 +260,6 @@ const Systems = () => {
                 </span>
               ))}
             </div>
-            <ul className="list-disc pl-5 mt-4 text-white/85 space-y-2">
-              {p.highlights.map((h, k) => (
-                <li key={k}>{h}</li>
-              ))}
-            </ul>
-
             {p.caseFile ? (
               <details className="case-file mt-4">
                 <summary>{s.caseFile}</summary>
@@ -276,6 +273,11 @@ const Systems = () => {
                 </dl>
               </details>
             ) : null}
+            <ul className="list-disc pl-5 mt-4 text-white/85 space-y-2">
+              {p.highlights.map((h, k) => (
+                <li key={k}>{h}</li>
+              ))}
+            </ul>
 
             <div className="mt-4 flex flex-wrap gap-3">
               {p.links.caseStudy && (

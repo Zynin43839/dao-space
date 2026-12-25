@@ -38,6 +38,8 @@ export const STRINGS = {
       "Client names and documents stay private. What is shown here is the type of work and the part of it I did.",
     contactCopy:
       "Open to business analyst and system analyst roles, and to occasional research or documentation work. Email or phone reaches me fastest.",
+    skillsIntro:
+      "Each group below comes from named work on this page. Analysis, modelling and specification come from RAG-Diary, Shared Album and HugPaw. Research, statistics and editing come from paid client work since 2023. Programming languages, frameworks and databases come from the Generation Thailand bootcamp and the solo builds linked above.",
     terminal: "Terminal view",
     built: "Built with Vite + React + Tailwind",
     cvPdf: "CV (PDF)",
@@ -67,7 +69,7 @@ export const STRINGS = {
       work: "โปรเจกต์",
       ai: "การใช้ AI",
       experience: "ประสบการณ์",
-      tech: "เทค",
+      tech: "เทคโนโลยี",
       contact: "ติดต่อ",
     },
     downloadCv: "ดาวน์โหลด CV",
@@ -92,7 +94,9 @@ export const STRINGS = {
     demo: "เดโม",
     workNote: "ไม่เปิดเผยชื่อลูกค้าและตัวเอกสาร สิ่งที่แสดงคือประเภทงานและส่วนที่ทำ",
     contactCopy:
-      "เปิดรับตำแหน่งนักวิเคราะห์ธุรกิจและนักวิเคราะห์ระบบ และรับงานวิจัยหรืองานเอกสารเป็นครั้งคราว ติดต่อทางอีเมลหรือโทรศัพท์ได้เร็วที่สุด",
+      "เปิดรับตำแหน่งนักวิเคราะห์ธุรกิจและนักวิเคราะห์ระบบ และรับงานวิจัยหรืองานเอกสารเป็นครั้งคราว ติดต่อกลับได้เร็วที่สุดทางอีเมลหรือโทรศัพท์",
+    skillsIntro:
+      "แต่ละกลุ่มด้านล่างมาจากงานที่ระบุไว้ในหน้านี้ กลุ่มการวิเคราะห์ การสร้างแบบจำลอง และข้อกำหนดมาจาก RAG-Diary, Shared Album และ HugPaw ส่วนงานวิจัย สถิติ และการเขียนมาจากงานลูกค้าที่ได้รับค่าตอบแทนตั้งแต่ปี 2566 ส่วนภาษาโปรแกรม เฟรมเวิร์ก และฐานข้อมูลมาจาก bootcamp ของ Generation Thailand และงานสร้างระบบคนเดียวที่เชื่อมไว้ด้านบน",
     terminal: "มุมมอง terminal",
     built: "สร้างด้วย Vite + React + Tailwind",
     cvPdf: "CV (PDF)",
